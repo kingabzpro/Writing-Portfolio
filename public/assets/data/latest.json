@@ -7,17 +7,17 @@
     "imageUrl": "/assets/images/latest/meet-laya-kdnuggets.webp"
   },
   {
-    "title": "The Only Free Course You Need To Become a Professional Data Engineer",
-    "url": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
-    "date": "2026-12-01",
-    "publication": "KDnuggets",
-    "imageUrl": "/assets/images/latest/data-engineering-zoomcamp-kdnuggets.webp"
+    "title": "Getting Started With GLM-5.4 and ZCode 4.0: A Complete Guide",
+    "url": "https://www.datacamp.com/tutorial/glm-5-4-tutorial",
+    "date": "2026-11-27",
+    "publication": "DataCamp",
+    "imageUrl": "/assets/images/latest/glm-zcode-datacamp.webp"
   },
   {
-    "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
-    "url": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
-    "date": "2026-12-01",
-    "publication": "KDnuggets",
-    "imageUrl": "/assets/images/latest/five-zoomcamps-kdnuggets.webp"
+    "title": "Gemini 4 Hydrogen Tutorial: Build a Full-Stack App Using Gemini 4 Hydrogen and Antigravity CLI",
+    "url": "https://www.datacamp.com/tutorial/gemini-4-hydrogen-tutorial",
+    "date": "2026-11-26",
+    "publication": "DataCamp",
+    "imageUrl": "/assets/images/latest/gemini-hydrogen-datacamp.webp"
   }
 ]
