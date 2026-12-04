@@ -3,18 +3,21 @@
     "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
     "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
     "date": "2026-12-03",
-    "publication": "KDnuggets"
+    "publication": "KDnuggets",
+    "imageUrl": "/assets/images/latest/meet-laya-kdnuggets.webp"
   },
   {
     "title": "The Only Free Course You Need To Become a Professional Data Engineer",
     "url": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
     "date": "2026-12-01",
-    "publication": "KDnuggets"
+    "publication": "KDnuggets",
+    "imageUrl": "/assets/images/latest/data-engineering-zoomcamp-kdnuggets.webp"
   },
   {
     "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
     "url": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
     "date": "2026-12-01",
-    "publication": "KDnuggets"
+    "publication": "KDnuggets",
+    "imageUrl": "/assets/images/latest/five-zoomcamps-kdnuggets.webp"
   }
 ]
