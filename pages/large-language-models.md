@@ -11,6 +11,7 @@ A collection of resources, tutorials, and articles about Large Language Models (
 - [Running LLMs Locally Does Not Mean Your Data Is Safe: What Cohere’s Study Reveals](https://www.kdnuggets.com/running-llms-locally-does-not-mean-your-data-is-safe-what-coheres-study-reveals)
 - [How to Run Motif 3 Locally With DS4 and Turn It Into a Coding Agent](https://www.datacamp.com/tutorial/run-motif-3-locally-with-ds4)
 - [LMCache Tutorial: Build a Scalable KV Cache Layer for LLM Inference](https://www.datacamp.com/tutorial/lmcache-tutorial)
+- [5 Free LLM API Providers You Can Use in 2026](https://www.kdnuggets.com/5-free-llm-api-providers-you-can-use-in-2026)
 - [How to Use Unsloth Desktop for Local AI Workflows](https://www.datacamp.com/tutorial/how-to-use-unsloth-desktop)
 - [How LLM Inference Works: A Practical Guide to Serving and Optimizing Large Language Models](https://www.datacamp.com/tutorial/how-llm-inference-works)
 - [The Best GPU Cloud Providers for LLM Training and Inference](https://www.datacamp.com/blog/best-gpu-cloud-providers)

@@ -132,6 +132,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "10 GitHub Repositories to Master AI Decision Models",
+    "url": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "KDnuggets"
+  },
+  {
     "title": "10 GitHub Repositories to Master Backend Development",
     "url": "https://www.kdnuggets.com/10-github-repositories-to-master-backend-development",
     "category": "Career Advice",
@@ -402,12 +408,6 @@
     "publication": "KDnuggets"
   },
   {
-    "title": "28 Data Analytics Projects for All Levels in 2025",
-    "url": "https://www.datacamp.com/blog/data-analytics-projects-all-levels",
-    "category": "Data Science",
-    "publication": "DataCamp"
-  },
-  {
     "title": "28 Top Data Scientist Interview Questions For All Levels",
     "url": "https://www.datacamp.com/blog/data-scientist-interview-questions",
     "category": "Career Advice",
@@ -490,6 +490,12 @@
     "url": "https://www.kdnuggets.com/3-ways-to-generate-hyper-realistic-faces-using-stable-diffusion",
     "category": "Computer Vision",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "30 Data Analytics Projects for All Levels in 2026",
+    "url": "https://www.datacamp.com/blog/data-analytics-projects-all-levels",
+    "category": "Data Science",
+    "publication": "DataCamp"
   },
   {
     "title": "32 MCP Servers You Need To Check Out Now",
@@ -678,6 +684,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "5 Free LLM API Providers You Can Use in 2026",
+    "url": "https://www.kdnuggets.com/5-free-llm-api-providers-you-can-use-in-2026",
+    "category": "Large Language Models (LLMs)",
+    "publication": "KDnuggets"
+  },
+  {
     "title": "5 Free Microsoft GitHub Courses to Learn Data Science and Artificial Intelligence",
     "url": "https://www.kdnuggets.com/5-free-microsoft-github-courses-to-learn-data-science-and-artificial-intelligence",
     "category": "Career Advice",
@@ -852,6 +864,12 @@
     "publication": "Statology"
   },
   {
+    "title": "5 Ways I Access Coding Models for Free",
+    "url": "https://www.kdnuggets.com/5-ways-i-access-coding-models-for-free",
+    "category": "Programming",
+    "publication": "KDnuggets"
+  },
+  {
     "title": "5 Ways To Use LLMs On Your Laptop",
     "url": "https://www.kdnuggets.com/5-ways-to-use-llms-on-your-laptop",
     "category": "Artificial Intelligence (AI)",
@@ -933,6 +951,12 @@
     "title": "7 Best Cloud Database Platforms",
     "url": "https://www.kdnuggets.com/7-best-cloud-database-platforms",
     "category": "Data Engineering",
+    "publication": "KDnuggets"
+  },
+  {
+    "title": "7 Best Rust Packages for Building AI Agents in 2026",
+    "url": "https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026",
+    "category": "Programming",
     "publication": "KDnuggets"
   },
   {
@@ -2244,6 +2268,12 @@
     "publication": "DataCamp"
   },
   {
+    "title": "Gemini 4 Hydrogen Tutorial: Build a Full-Stack App Using Gemini 4 Hydrogen and Antigravity CLI",
+    "url": "https://www.datacamp.com/tutorial/gemini-4-hydrogen-tutorial",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "Gemma 3n: Smarter, Faster, and Offline-Ready",
     "url": "https://www.kdnuggets.com/gemma-3n-smarter-faster-and-offline-ready",
     "category": "Artificial Intelligence (AI)",
@@ -2266,6 +2296,12 @@
     "url": "https://www.kdnuggets.com/getting-started-with-claude-3-opus-that-just-destroyed-gpt-4-and-gemini",
     "category": "Large Language Models (LLMs)",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "Getting Started With GLM-5.4 and ZCode 4.0: A Complete Guide",
+    "url": "https://www.datacamp.com/tutorial/glm-5-4-tutorial",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
   },
   {
     "title": "Getting Started With Go Programing For Data Science",
@@ -3192,6 +3228,12 @@
     "publication": "Machinelearningmastery"
   },
   {
+    "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+    "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "KDnuggets"
+  },
+  {
     "title": "Meta Muse Wonder Tutorial: Build a Medical Claim Checker With Python",
     "url": "https://www.datacamp.com/tutorial/meta-muse-wonder-tutorial",
     "category": "Artificial Intelligence (AI)",
@@ -3876,12 +3918,6 @@
     "publication": "KDnuggets"
   },
   {
-    "title": "The Complete Collection of Data Science Cheat Sheets - Ebook",
-    "url": "https://www.kdnuggets.com/news/subscribe.html",
-    "category": "Books by Abid",
-    "publication": "KDnuggets"
-  },
-  {
     "title": "The Complete Collection of Data Science Cheat Sheets – Part 1",
     "url": "https://www.kdnuggets.com/2022/02/complete-collection-data-science-cheat-sheets-part-1.html",
     "category": "Data Science",
@@ -4035,6 +4071,12 @@
     "title": "The Ultimate Open-Source Large Language Model Ecosystem",
     "url": "https://www.kdnuggets.com/2023/05/ultimate-opensource-large-language-model-ecosystem.html",
     "category": "Large Language Models (LLMs)",
+    "publication": "KDnuggets"
+  },
+  {
+    "title": "This Python Library Can Run Pandas Workloads Up to 20x Faster",
+    "url": "https://www.kdnuggets.com/this-python-library-can-run-pandas-workloads-up-to-20x-faster",
+    "category": "Python",
     "publication": "KDnuggets"
   },
   {
@@ -4304,6 +4346,12 @@
   {
     "title": "Top 5 Open-Source AI Model API Providers",
     "url": "https://www.kdnuggets.com/top-5-open-source-ai-model-api-providers",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "KDnuggets"
+  },
+  {
+    "title": "Top 5 Open-Source Alternatives to OpenAI Dots",
+    "url": "https://www.kdnuggets.com/top-5-open-source-alternatives-to-openai-dots",
     "category": "Artificial Intelligence (AI)",
     "publication": "KDnuggets"
   },

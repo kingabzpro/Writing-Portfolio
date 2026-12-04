@@ -10,7 +10,7 @@ A collection of resources, tutorials, and articles about Data Science.
 - [How to Clean Messy CSV Files with Python: A Beginner’s Guide](https://www.kdnuggets.com/how-to-clean-messy-csv-files-with-python-a-beginners-guide)
 - [Pandas GroupBy Explained With Examples](https://www.kdnuggets.com/pandas-groupby-explained-with-examples)
 - [Top 7 n8n Workflow Templates for Data Science](https://www.kdnuggets.com/top-7-n8n-workflow-templates-for-data-science)
-- [28 Data Analytics Projects for All Levels in 2025](https://www.datacamp.com/blog/data-analytics-projects-all-levels)
+- [30 Data Analytics Projects for All Levels in 2026](https://www.datacamp.com/blog/data-analytics-projects-all-levels)
 - [Top 10 Free API Providers for Data Science Projects](https://www.kdnuggets.com/top-10-free-api-providers-for-data-science-projects)
 - [Kaggle CLI Cheat Sheet](https://www.kdnuggets.com/kaggle-cli-cheat-sheet)
 - [7 Tools I Cannot Live Without as a Data Scientist](https://www.kdnuggets.com/7-tools-cannot-live-without-data-scientist)

@@ -1,23 +1,20 @@
 [
   {
-    "title": "How to Run Inkling 2 Mini Locally on an RTX 3090 Using Unsloth Studio",
-    "url": "https://www.kdnuggets.com/how-to-run-inkling-2-mini-locally-on-an-rtx-3090-using-unsloth-studio",
-    "date": "2026-11-24",
-    "publication": "KDnuggets",
-    "imageUrl": "/assets/images/latest/inkling-kdnuggets.webp"
+    "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+    "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+    "date": "2026-12-03",
+    "publication": "KDnuggets"
   },
   {
-    "title": "7 Most Downloaded AI Models on Hugging Face",
-    "url": "https://www.kdnuggets.com/7-most-downloaded-ai-models-on-hugging-face",
-    "date": "2026-11-24",
-    "publication": "KDnuggets",
-    "imageUrl": "/assets/images/latest/hugging-face-kdnuggets.webp"
+    "title": "The Only Free Course You Need To Become a Professional Data Engineer",
+    "url": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
+    "date": "2026-12-01",
+    "publication": "KDnuggets"
   },
   {
-    "title": "How to Run Qwen3.8-Flash-Next Locally for Fast AI Coding on Your Gaming PC",
-    "url": "https://www.datacamp.com/tutorial/how-to-run-qwen3-8-flash-next-locally",
-    "date": "2026-11-24",
-    "publication": "DataCamp",
-    "imageUrl": "/assets/images/latest/qwen-strata-monitor.webp"
+    "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
+    "url": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
+    "date": "2026-12-01",
+    "publication": "KDnuggets"
   }
 ]

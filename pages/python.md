@@ -8,6 +8,7 @@ A collection of resources, tutorials, and articles about Python.
 - [Extract Structured Web Data with Python and Olostep](https://huggingface.co/blog/kingabzpro/olostep-llm-extract)
 - [13 Best Web Scraping Tools in 2026](https://www.firecrawl.dev/blog/best-web-scraping-tools)
 - [How to Monitor Any Website for Changes with Olostep](https://www.olostep.com/blog/how-to-monitor-any-website-for-changes-with-olostep)
+- [This Python Library Can Run Pandas Workloads Up to 20x Faster](https://www.kdnuggets.com/this-python-library-can-run-pandas-workloads-up-to-20x-faster)
 - [Top 15 Python Frameworks for Building Complete Agentic AI Applications](https://www.datacamp.com/blog/top-python-frameworks-for-agentic-ai)
 - [How to Build a Simple AI Web Scraper with Python](https://www.kdnuggets.com/how-to-build-a-simple-ai-web-scraper-with-python)
 - [5 Easy Ways to Install Python on Windows](https://www.kdnuggets.com/5-easy-ways-to-install-python-on-windows)

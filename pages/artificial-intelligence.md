@@ -9,6 +9,11 @@ A collection of resources, tutorials, and articles about Artificial Intelligence
 
 ## Articles
 
+- [Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU](https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu)
+- [10 GitHub Repositories to Master AI Decision Models](https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models)
+- [Getting Started With GLM-5.4 and ZCode 4.0: A Complete Guide](https://www.datacamp.com/tutorial/glm-5-4-tutorial)
+- [Top 5 Open-Source Alternatives to OpenAI Dots](https://www.kdnuggets.com/top-5-open-source-alternatives-to-openai-dots)
+- [Gemini 4 Hydrogen Tutorial: Build a Full-Stack App Using Gemini 4 Hydrogen and Antigravity CLI](https://www.datacamp.com/tutorial/gemini-4-hydrogen-tutorial)
 - [7 Most Downloaded AI Models on Hugging Face](https://www.kdnuggets.com/7-most-downloaded-ai-models-on-hugging-face)
 - [Decision AI Explained in 5 Minutes](https://www.kdnuggets.com/decision-ai-explained-in-5-minutes)
 - [Qwen4-Max Tutorial: Build a Legal Notice Analyzer](https://www.datacamp.com/tutorial/qwen4-max-tutorial)
