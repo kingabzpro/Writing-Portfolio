@@ -10,26 +10,35 @@ title: Contact Me
 </div>
 
 <div class="contact-grid">
+<section class="contact-card">
+<h2>What to include</h2>
+<ul class="contact-list">
+<li>Your goal or question</li>
+<li>Relevant links (article, repo, profile, or company page)</li>
+<li>Any timeline or priority</li>
+</ul>
+<p class="contact-note">The more context you share, the faster I can give a useful response.</p>
+</section>
+
 <section class="contact-card contact-form-card">
 <h2>Send a message</h2>
 <form class="contact-form" action="https://formspree.io/f/mwplnoqv" method="POST">
 <label class="form-field">
 <span>Your name</span>
-<input type="text" name="name" autocomplete="name" required placeholder="Jane Doe" />
+<input type="text" name="name" required placeholder="Jane Doe" />
 </label>
 <label class="form-field">
 <span>Your email</span>
-<input type="email" name="email" autocomplete="email" required placeholder="jane@company.com" />
+<input type="email" name="email" required placeholder="jane@company.com" />
 </label>
 <label class="form-field">
 <span>Subject</span>
 <input type="text" name="subject" required placeholder="Collaboration request" />
 </label>
-<div class="form-field">
-<label for="contact-message">Your message</label>
-<span class="contact-note" id="contact-message-hint">Include your goal, any relevant links, and your timeline if you have one.</span>
-<textarea id="contact-message" name="message" aria-describedby="contact-message-hint" required rows="6" placeholder="Tell me what you are working on and how I can help."></textarea>
-</div>
+<label class="form-field">
+<span>Your message</span>
+<textarea name="message" required rows="6" placeholder="Tell me what you are working on and how I can help."></textarea>
+</label>
 <button type="submit" class="contact-submit">Send Message</button>
 </form>
 </section>

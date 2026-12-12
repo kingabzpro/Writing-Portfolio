@@ -104,12 +104,13 @@ const totalArticleCount = categories.reduce((total, item) => total + item.articl
 const publications = await countPublications();
 ---
 
-<aside id="sidebar" aria-label="Topic navigation" tabindex="-1">
+<aside id="sidebar" aria-label="Topic navigation">
   <div class="sidebar-heading">
     <h2>Categories</h2>
     <details class="sidebar-publication-menu">
-      <summary class="sidebar-total">
-        By publication
+      <summary class="sidebar-total" aria-label={`${totalArticleCount} articles across all categories. Expand articles by publication.`}>
+        <span>{totalArticleCount}</span>
+        <small>articles</small>
       </summary>
       <div class="sidebar-publications" aria-label="Articles by publication">
         {publications.map((item) => (
@@ -121,12 +122,12 @@ const publications = await countPublications();
       </div>
     </details>
   </div>
-  <p class="sidebar-subtitle">{totalArticleCount} articles, sorted by category size</p>
+  <p class="sidebar-subtitle">Sorted by article count</p>
   <ul>
     {
       categories.map((item) => (
         <li>
-          <a href={item.href} aria-current={Astro.url.pathname === item.href ? "page" : undefined}>
+          <a href={item.href}>
             <CategoryIcon slug={item.slug} />
             <span class="sidebar-label">{item.label}</span>
             {item.articleCount > 0 ? (
