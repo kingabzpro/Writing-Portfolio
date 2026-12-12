@@ -58,6 +58,11 @@ const miscItems = [
     href: "/pages/cheat-sheets/"
   }
 ];
+const featuredArticles = [
+  { topic: "LLMs", title: "What is Retrieval-Augmented Generation (RAG)?", publication: "Statology", href: "https://www.statology.org/what-is-retrieval-augmented-generation-rag/" },
+  { topic: "MLOps", title: "Train, Serve, and Deploy a Scikit-learn Model with FastAPI", publication: "Machine Learning Mastery", href: "https://machinelearningmastery.com/train-serve-and-deploy-a-scikit-learn-model-with-fastapi/" },
+  { topic: "Python", title: "7 Real-World Python Projects You Can Build in 2026 (With Guides)", publication: "KDnuggets", href: "https://www.kdnuggets.com/7-real-world-python-projects-you-can-build-in-2026-with-guides" }
+];
 const homeStructuredData = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
@@ -90,21 +95,29 @@ const homeStructuredData = {
       fetchpriority="high"
     />
     <div class="author-bio">
-      <h2 class="author-title">Hello, I'm Abid Ali Awan</h2>
+      <h1 class="author-title">Hello, I'm Abid Ali Awan</h1>
       <p class="author-description">
-        I am a data scientist, AI engineer, and technical writer focused on building practical
-        machine learning solutions. I have written 800+ articles that simplify AI and data science
-        concepts, helping developers learn, build, and apply modern AI technologies.
-      </p>
-      <p class="author-description">
-        Reach out via the <a href="/pages/contact/" class="highlight-link">contact page</a> or connect
-        on LinkedIn.
+        I'm a data scientist, AI engineer, and technical writer. I write practical guides to AI,
+        machine learning, and data science.
       </p>
     </div>
   </section>
 
-  <LatestPosts />
   <SearchPanel />
+  <LatestPosts />
+
+  <section class="home-section">
+    <h2>Start Here</h2>
+    <ul class="featured-articles">
+      {featuredArticles.map((article) => (
+        <li class="featured-article">
+          <span class="featured-topic">{article.topic}</span>
+          <a href={article.href} target="_blank" rel="noreferrer">{article.title}</a>
+          <span class="featured-publication">{article.publication}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
 
   <section class="home-section">
     <h2>Author Expertise</h2>
@@ -150,7 +163,7 @@ const homeStructuredData = {
   </section>
 
   <section class="home-section">
-    <h2>Miscellaneous</h2>
+    <h2>More Resources</h2>
     <div class="misc-grid">
       {
         miscItems.map((item) => (

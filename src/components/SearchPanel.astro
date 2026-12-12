@@ -1,210 +1,219 @@
 ---
+import fs from "node:fs/promises";
+import path from "node:path";
 import { Icon } from "astro-icon/components";
+import type { SearchEntry } from "../types/content";
+
+const indexPath = path.resolve(process.cwd(), "public/search.json");
+const index = JSON.parse(await fs.readFile(indexPath, "utf8")) as SearchEntry[];
+const topics = [...new Set(index.map(({ category }) => category))].sort();
+const publications = [...new Set(index.flatMap(({ publication }) => publication ? [publication] : []))].sort();
 ---
 
-<section class="home-section" id="search-articles" tabindex="-1">
-  <h2>Search Articles</h2>
-  <div class="search-container" id="searchContainer">
-    <Icon name="fa6-solid:magnifying-glass" class="search-icon" aria-hidden="true" />
-    <input
-      type="text"
-      id="searchInput"
-      class="search-input"
-      placeholder="Search by title, publication, or category..."
-      autocomplete="off"
-      aria-label="Search articles"
-    />
-    <kbd class="search-kbd" aria-hidden="true">/</kbd>
-    <button type="button" id="searchClear" class="search-clear" aria-label="Clear search">
-      <Icon name="fa6-solid:xmark" class="search-clear-icon" aria-hidden="true" />
-    </button>
-  </div>
-  <p class="search-meta" id="searchMeta" aria-live="polite"></p>
-  <div id="searchResults" class="search-results"></div>
+<section class="home-section article-explorer" id="search-articles" aria-labelledby="explorer-title" tabindex="-1">
+  <h2 id="explorer-title">Explore {index.length.toLocaleString("en-US")} articles</h2>
+  <form class="explorer-form" role="search" aria-labelledby="explorer-title" hidden>
+    <div class="search-container">
+      <Icon name="fa6-solid:magnifying-glass" class="search-icon" aria-hidden="true" />
+      <input
+        type="search"
+        id="searchInput"
+        name="q"
+        class="search-input"
+        placeholder="Search articles"
+        autocomplete="off"
+        aria-label="Search articles"
+      />
+    </div>
+    <div class="explorer-filters">
+      <div class="explorer-filter">
+        <label for="article-topic">Topic</label>
+        <select id="article-topic" name="topic">
+          <option value="">All topics</option>
+          {topics.map((topic) => <option value={topic}>{topic}</option>)}
+        </select>
+      </div>
+      <div class="explorer-filter">
+        <label for="article-publication">Publication</label>
+        <select id="article-publication" name="publication">
+          <option value="">All</option>
+          {publications.map((publication) => <option value={publication}>{publication}</option>)}
+        </select>
+      </div>
+      <button class="explorer-button explorer-reset" type="reset" hidden>Clear</button>
+    </div>
+  </form>
+  <nav class="explorer-topics" aria-label="Popular article topics">
+    <a href="/pages/artificial-intelligence/">AI</a>
+    <a href="/pages/large-language-models/">LLMs</a>
+    <a href="/pages/python/">Python</a>
+    <a href="#sidebar">All categories <span aria-hidden="true">↓</span></a>
+  </nav>
+  <noscript><p>Browse the category links to find articles.</p></noscript>
+  <p class="search-meta" aria-live="polite" aria-atomic="true"></p>
+  <ul id="article-results" class="search-results"></ul>
+  <button class="explorer-button explorer-more" type="button" aria-controls="article-results" hidden>Load more</button>
+  <template class="explorer-result">
+    <li class="search-result">
+      <a></a>
+      <div class="search-result-meta">
+        <span class="publication-tag"></span>
+        <span class="search-result-category"></span>
+      </div>
+    </li>
+  </template>
 </section>
 
-<script is:inline>
-  const input = document.getElementById("searchInput");
-  const container = document.getElementById("searchContainer");
-  const clearBtn = document.getElementById("searchClear");
-  const resultsNode = document.getElementById("searchResults");
-  const metaNode = document.getElementById("searchMeta");
-  let articles = [];
-  let debounceTimer = null;
-  let searchLoadedPromise = null;
+<script>
+  import { prepareArticles, searchArticles } from "../lib/article-search";
+  import type { SearchEntry } from "../types/content";
 
-  function setSearchParam(query) {
-    const url = new URL(window.location.href);
-    if (query) {
-      url.searchParams.set("q", query);
-    } else {
-      url.searchParams.delete("q");
-    }
-    window.history.replaceState({}, "", url);
-  }
+  const explorer = document.querySelector<HTMLElement>(".article-explorer");
+  const form = explorer?.querySelector<HTMLFormElement>("form");
+  const input = explorer?.querySelector<HTMLInputElement>("#searchInput");
+  const topic = explorer?.querySelector<HTMLSelectElement>("#article-topic");
+  const publication = explorer?.querySelector<HTMLSelectElement>("#article-publication");
+  const reset = explorer?.querySelector<HTMLButtonElement>(".explorer-reset");
+  const more = explorer?.querySelector<HTMLButtonElement>(".explorer-more");
+  const status = explorer?.querySelector<HTMLElement>(".search-meta");
+  const results = explorer?.querySelector<HTMLUListElement>(".search-results");
+  const template = explorer?.querySelector<HTMLTemplateElement>(".explorer-result");
 
-  function setMeta(text) {
-    if (metaNode) metaNode.textContent = text || "";
-  }
+  if (form && input && topic && publication && reset && more && status && results && template) {
+    const pageSize = 25;
+    let indexRequest: Promise<ReturnType<typeof prepareArticles>> | undefined;
+    let matches: SearchEntry[] = [];
+    let shown = 0;
+    let timer: number;
+    let revision = 0;
+    form.hidden = false;
 
-  function clearResults() {
-    if (resultsNode) resultsNode.replaceChildren();
-    setMeta("");
-  }
-
-  function renderResults(results, query) {
-    if (!resultsNode) return;
-    resultsNode.replaceChildren();
-
-    if (!results.length) {
-      setMeta(`No results for "${query}"`);
-      return;
+    function loadIndex() {
+      indexRequest ??= fetch("/search.json").then(async (response) => {
+        if (!response.ok) throw new Error("Could not load articles");
+        return prepareArticles(await response.json());
+      }).catch((error) => {
+        indexRequest = undefined;
+        throw error;
+      });
+      return indexRequest;
     }
 
-    setMeta(`${results.length} result${results.length === 1 ? "" : "s"} for "${query}"`);
+    function showNextBatch(moveFocus = false) {
+      const batch = document.createDocumentFragment();
+      for (const article of matches.slice(shown, shown + pageSize)) {
+        const result = template!.content.cloneNode(true) as DocumentFragment;
+        const link = result.querySelector("a")!;
+        link.href = article.url;
+        link.textContent = article.title;
+        if (/^https?:/.test(article.url)) {
+          link.target = "_blank";
+          link.rel = "noreferrer";
+        }
 
-    const shown = results.slice(0, 25);
-    shown.forEach((article) => {
-      const card = document.createElement("div");
-      card.className = "search-result";
-
-      const link = document.createElement("a");
-      link.href = article.url;
-      link.textContent = article.title;
-      if (/^https?:/.test(article.url)) {
-        link.target = "_blank";
-        link.rel = "noreferrer";
+        const tag = result.querySelector<HTMLElement>(".publication-tag")!;
+        tag.textContent = article.publication ?? "";
+        if (!article.publication) tag.remove();
+        result.querySelector(".search-result-category")!.textContent = article.category;
+        batch.append(result);
       }
 
-      const category = document.createElement("div");
-      category.className = "search-result-category";
-      category.textContent = article.category;
+      const firstNewLink = batch.querySelector("a");
+      results!.append(batch);
+      if (moveFocus) firstNewLink?.focus();
+      shown = Math.min(shown + pageSize, matches.length);
+      more!.hidden = shown >= matches.length;
+      status!.textContent = matches.length
+        ? `Showing ${shown} of ${matches.length} article${matches.length === 1 ? "" : "s"}`
+        : "No matching articles. Try a different search or clear a filter.";
+    }
 
-      const meta = document.createElement("div");
-      meta.className = "search-result-meta";
+    function updateUrl() {
+      const url = new URL(location.href);
+      for (const control of [input!, topic!, publication!]) {
+        const value = control.value.trim();
+        if (value) url.searchParams.set(control.name, value);
+        else url.searchParams.delete(control.name);
+      }
+      history.replaceState(history.state, "", url);
+    }
 
-      if (article.publication) {
-        const publication = document.createElement("span");
-        publication.className = "publication-tag";
-        publication.textContent = article.publication;
-        meta.append(publication);
+    async function updateResults() {
+      window.clearTimeout(timer);
+      const currentRevision = ++revision;
+      const query = input!.value.trim();
+      const category = topic!.value;
+      const publisher = publication!.value;
+      const active = Boolean(query || category || publisher);
+      updateUrl();
+      reset!.hidden = !active;
+      more!.hidden = true;
+      if (!active) {
+        results!.replaceChildren();
+        status!.textContent = "";
+        return;
       }
 
-      meta.append(category);
-      card.append(link, meta);
-      resultsNode.append(card);
+      if (!indexRequest) status!.textContent = "Loading articles…";
+      try {
+        const articles = await loadIndex();
+        if (currentRevision !== revision) return;
+        matches = searchArticles(articles, { query, category, publication: publisher });
+        shown = 0;
+        results!.replaceChildren();
+        showNextBatch();
+        if (matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+          results!.animate([{ opacity: 0.78 }, { opacity: 1 }], { duration: 150 });
+        }
+      } catch {
+        if (currentRevision !== revision) return;
+        results!.replaceChildren();
+        status!.textContent = "Could not load articles. Press Enter in search to try again.";
+      }
+    }
+
+    function restoreUrl() {
+      const params = new URLSearchParams(location.search);
+      for (const control of [input!, topic!, publication!]) {
+        control.value = params.get(control.name) ?? "";
+      }
+      void updateResults();
+    }
+
+    input.addEventListener("input", () => {
+      ++revision;
+      window.clearTimeout(timer);
+      timer = window.setTimeout(updateResults, 120);
     });
-  }
-
-  async function loadSearchData() {
-    try {
-      const response = await fetch("/search.json", { priority: "low" });
-      if (!response.ok) throw new Error("Failed to load search data");
-      const payload = await response.json();
-      articles = Array.isArray(payload)
-        ? payload.map((article) => ({
-            ...article,
-            searchTitle: (article.title || "").toLowerCase(),
-            searchContent: (article.content || "").toLowerCase(),
-            searchCategory: (article.category || "").toLowerCase(),
-            searchPublication: (article.publication || "").toLowerCase()
-          }))
-        : [];
-    } catch (error) {
-      console.error("Error loading search data:", error);
-      setMeta("Error loading search data. Please try again later.");
-    }
-  }
-
-  function ensureSearchData() {
-    if (!searchLoadedPromise) {
-      searchLoadedPromise = loadSearchData();
-    }
-
-    return searchLoadedPromise;
-  }
-
-  async function runSearch(query) {
-    if (!resultsNode) return;
-    if (query.length < 2) {
-      clearResults();
-      return;
-    }
-
-    await ensureSearchData();
-
-    const matched = articles.filter((article) => {
-      return (
-        article.searchTitle.includes(query) ||
-        article.searchContent.includes(query) ||
-        article.searchCategory.includes(query) ||
-        article.searchPublication.includes(query)
-      );
+    input.addEventListener("focus", () => void loadIndex().catch(() => {}), { once: true });
+    topic.addEventListener("change", updateResults);
+    publication.addEventListener("change", updateResults);
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      void updateResults();
     });
-    renderResults(matched, query);
-  }
-
-  input?.addEventListener("input", (event) => {
-    const value = event.target.value;
-    const query = value.trim().toLowerCase();
-    if (container) container.classList.toggle("has-value", value.length > 0);
-    window.clearTimeout(debounceTimer);
-    debounceTimer = window.setTimeout(() => {
-      setSearchParam(query);
-      void runSearch(query);
-    }, 120);
-  });
-
-  input?.addEventListener("focus", () => {
-    void ensureSearchData();
-  }, { once: true });
-
-  clearBtn?.addEventListener("click", () => {
-    if (!input) return;
-    input.value = "";
-    container?.classList.remove("has-value");
-    setSearchParam("");
-    clearResults();
-    input.focus();
-  });
-
-  document.addEventListener("keydown", (event) => {
-    const target = event.target;
-    const isTyping =
-      target instanceof HTMLElement &&
-      (target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.isContentEditable);
-
-    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+    form.addEventListener("reset", (event) => {
       event.preventDefault();
-      void ensureSearchData();
-      input?.focus();
-      input?.select();
-      return;
-    }
+      input.value = "";
+      topic.value = "";
+      publication.value = "";
+      input.focus();
+      void updateResults();
+    });
+    more.addEventListener("click", () => showNextBatch(true));
 
-    if (event.key === "/" && !isTyping) {
-      event.preventDefault();
-      void ensureSearchData();
-      input?.focus();
-      return;
-    }
-
-    if (event.key === "Escape" && document.activeElement === input) {
-      if (input && input.value) {
+    document.addEventListener("keydown", (event) => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        input.focus();
+        input.select();
+      } else if (event.key === "Escape" && document.activeElement === input && input.value) {
+        event.preventDefault();
         input.value = "";
-        container?.classList.remove("has-value");
-        setSearchParam("");
-        clearResults();
-      } else {
-        input?.blur();
+        void updateResults();
       }
-    }
-  });
-
-  const initialQuery = new URLSearchParams(window.location.search).get("q")?.trim() ?? "";
-  if (input && initialQuery.length > 0) {
-    input.value = initialQuery;
-    container?.classList.add("has-value");
-    void runSearch(initialQuery.toLowerCase());
+    });
+    window.addEventListener("popstate", restoreUrl);
+    restoreUrl();
   }
 </script>

@@ -30,6 +30,12 @@
     "publication": "DataCamp"
   },
   {
+    "title": "10 Best Desktop AI Apps for Getting Real Work Done in 2027",
+    "url": "https://www.datacamp.com/blog/best-desktop-ai-apps",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "10 ChatGPT Plugins for Data Science Cheat Sheet",
     "url": "https://www.kdnuggets.com/2023/06/10-chatgpt-plugins-data-science-cheat-sheet.html",
     "category": "Cheat Sheets",
@@ -408,12 +414,6 @@
     "publication": "KDnuggets"
   },
   {
-    "title": "28 Top Data Scientist Interview Questions For All Levels",
-    "url": "https://www.datacamp.com/blog/data-scientist-interview-questions",
-    "category": "Career Advice",
-    "publication": "DataCamp"
-  },
-  {
     "title": "3 APIs to Access Gemini 2.5 Pro",
     "url": "https://www.kdnuggets.com/3-apis-to-access-gemini-2-5-pro",
     "category": "Artificial Intelligence (AI)",
@@ -502,6 +502,12 @@
     "url": "https://www.kdnuggets.com/32-mcp-servers-you-need-to-check-out-now",
     "category": "Artificial Intelligence (AI)",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "35 Top Data Scientist Interview Questions For All Levels",
+    "url": "https://www.datacamp.com/blog/data-scientist-interview-questions",
+    "category": "Career Advice",
+    "publication": "DataCamp"
   },
   {
     "title": "4 Ways to Rename Pandas Columns",
@@ -1196,6 +1202,12 @@
   {
     "title": "7 Real World AI Projects to Build in 2026 (with Guides)",
     "url": "https://www.kdnuggets.com/7-real-world-ai-projects-to-build-in-2026-with-guides",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "KDnuggets"
+  },
+  {
+    "title": "7 Real-Time AI Models for Natural Voice Conversations",
+    "url": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
     "category": "Artificial Intelligence (AI)",
     "publication": "KDnuggets"
   },
@@ -2184,6 +2196,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+    "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "KDnuggets"
+  },
+  {
     "title": "Free Data Engineering Courses",
     "url": "https://www.kdnuggets.com/2022/05/free-data-engineering-courses.html",
     "category": "Data Engineering",
@@ -2403,6 +2421,12 @@
     "title": "Getting Started with the Data Engineer Handbook",
     "url": "https://www.kdnuggets.com/getting-started-data-engineer-handbook",
     "category": "Data Engineering",
+    "publication": "KDnuggets"
+  },
+  {
+    "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+    "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+    "category": "Artificial Intelligence (AI)",
     "publication": "KDnuggets"
   },
   {
@@ -3696,6 +3720,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+    "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+    "category": "Python",
+    "publication": "KDnuggets"
+  },
+  {
     "title": "Securing FastAPI Endpoints for MLOps: An Authentication Guide",
     "url": "https://machinelearningmastery.com/securing-fastapi-endpoints-for-mlops-an-authentication-guide/",
     "category": "Python",
@@ -3712,6 +3742,12 @@
     "url": "https://nexusml.co/blog/securing_fastapi_ml_application/",
     "category": "Machine Learning Operations (MLOps)",
     "publication": "Nexusml"
+  },
+  {
+    "title": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
+    "url": "https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python",
+    "category": "Large Language Models (LLMs)",
+    "publication": "KDnuggets"
   },
   {
     "title": "Setting Up VSCode For Python: A Complete Guide",
@@ -4918,6 +4954,12 @@
     "url": "https://www.kdnuggets.com/why-deepseek-v4-1-flash-is-such-an-exciting-open-model-release",
     "category": "Artificial Intelligence (AI)",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "Why Pay for Wispr Flow? Try These 10 Free Alternatives",
+    "url": "https://www.datacamp.com/blog/wispr-flow-alternatives",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
   },
   {
     "title": "Why is DuckDB Getting Popular?",

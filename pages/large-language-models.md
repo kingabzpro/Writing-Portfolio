@@ -4,6 +4,7 @@ A collection of resources, tutorials, and articles about Large Language Models (
 
 ## Articles
 
+- [See Inside an LLM: Visualize Mixture-of-Experts Routing with Python](https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python)
 - [How to Run Inkling 2 Mini Locally on an RTX 3090 Using Unsloth Studio](https://www.kdnuggets.com/how-to-run-inkling-2-mini-locally-on-an-rtx-3090-using-unsloth-studio)
 - [How to Run Qwen3.8-Flash-Next Locally for Fast AI Coding on Your Gaming PC](https://www.datacamp.com/tutorial/how-to-run-qwen3-8-flash-next-locally)
 - [Can This Open-Source Model Beat AI Detectors? Let’s Test It Locally](https://www.kdnuggets.com/can-this-open-source-model-beat-ai-detectors-lets-test-it-locally)

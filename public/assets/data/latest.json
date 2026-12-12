@@ -1,10 +1,17 @@
 [
   {
-    "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
-    "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
-    "date": "2026-12-03",
+    "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+    "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+    "date": "2026-12-08",
     "publication": "KDnuggets",
-    "imageUrl": "/assets/images/latest/meet-laya-kdnuggets.webp"
+    "imageUrl": "https://www.kdnuggets.com/wp-content/uploads/awan_getting_started_gemini_4_carbon_api_practical_python_tutorial_1.png"
+  },
+  {
+    "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+    "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+    "date": "2026-12-07",
+    "publication": "KDnuggets",
+    "imageUrl": "https://www.kdnuggets.com/wp-content/uploads/awan_scrape_images_pdfs_videos_python_2_lines_2.png"
   },
   {
     "title": "Getting Started With GLM-5.4 and ZCode 4.0: A Complete Guide",
@@ -12,12 +19,5 @@
     "date": "2026-11-27",
     "publication": "DataCamp",
     "imageUrl": "/assets/images/latest/glm-zcode-datacamp.webp"
-  },
-  {
-    "title": "Gemini 4 Hydrogen Tutorial: Build a Full-Stack App Using Gemini 4 Hydrogen and Antigravity CLI",
-    "url": "https://www.datacamp.com/tutorial/gemini-4-hydrogen-tutorial",
-    "date": "2026-11-26",
-    "publication": "DataCamp",
-    "imageUrl": "/assets/images/latest/gemini-hydrogen-datacamp.webp"
   }
 ]

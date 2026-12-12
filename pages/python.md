@@ -4,6 +4,7 @@ A collection of resources, tutorials, and articles about Python.
 
 ## Articles
 
+- [Scrape Images, PDFs, and Videos with Python in 2 Lines](https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines)
 - [Web Scraping 7,000 Pages in 3 Minutes with Python and Olostep](https://www.kdnuggets.com/web-scraping-7000-pages-in-3-minutes-with-python-and-olostep)
 - [Extract Structured Web Data with Python and Olostep](https://huggingface.co/blog/kingabzpro/olostep-llm-extract)
 - [13 Best Web Scraping Tools in 2026](https://www.firecrawl.dev/blog/best-web-scraping-tools)

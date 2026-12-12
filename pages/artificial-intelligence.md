@@ -9,6 +9,11 @@ A collection of resources, tutorials, and articles about Artificial Intelligence
 
 ## Articles
 
+- [7 Real-Time AI Models for Natural Voice Conversations](https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations)
+- [Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial](https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial)
+- [10 Best Desktop AI Apps for Getting Real Work Done in 2027](https://www.datacamp.com/blog/best-desktop-ai-apps)
+- [Forget LLMs: Next-Concept Modeling Could Change AI Forever](https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever)
+- [Why Pay for Wispr Flow? Try These 10 Free Alternatives](https://www.datacamp.com/blog/wispr-flow-alternatives)
 - [Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU](https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu)
 - [10 GitHub Repositories to Master AI Decision Models](https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models)
 - [Getting Started With GLM-5.4 and ZCode 4.0: A Complete Guide](https://www.datacamp.com/tutorial/glm-5-4-tutorial)
