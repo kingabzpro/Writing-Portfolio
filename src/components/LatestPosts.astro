@@ -14,7 +14,12 @@ try {
   latest = [];
 }
 
-const covers = latest.length ? await coversForArticles() : new Map();
+const posts = latest.map((item) => {
+  const imageUrl = typeof item.imageUrl === "string" ? item.imageUrl.trim() : "";
+  const hasImageUrl = /^(?:https:\/\/[^/\s]|\/(?![\/\\]))/i.test(imageUrl);
+  return { item, imageUrl: hasImageUrl ? imageUrl : undefined };
+});
+const fallbackCovers = posts.some(({ imageUrl }) => !imageUrl) ? await coversForArticles() : undefined;
 const dateFormatter = new Intl.DateTimeFormat("en-US", {
   year: "numeric",
   month: "short",
@@ -35,20 +40,19 @@ function formatDate(value: string): string {
       <p>No recent posts.</p>
     ) : (
       <ul class:list={["latest-stories", { "has-supporting-stories": latest.length > 1 }]}>
-        {latest.map((item, index) => {
-          const imageUrl = typeof item.imageUrl === "string" ? item.imageUrl.trim() : "";
-          const hasImageUrl = /^(?:https:\/\/[^/\s]|\/(?![\/\\]))/i.test(imageUrl);
-          const cover = hasImageUrl ? imageUrl : covers.get(item.url);
+        {posts.map(({ item, imageUrl }, index) => {
+          const cover = imageUrl ?? fallbackCovers?.get(item.url);
           const lead = index === 0;
           const imageClass = lead ? "latest-lead-cover" : "latest-thumbnail";
           const loading = lead ? "eager" : "lazy";
+          const fetchPriority = lead ? "high" : undefined;
           return (
             <li class:list={{ "latest-lead": lead }}>
               <a class:list={["latest-story", { "supporting-story": !lead }]} href={item.url} target="_blank" rel="noreferrer">
                 {cover && (
                   <div class="story-media">
                     {typeof cover === "string" ? (
-                      <img src={cover} alt="" class={imageClass} loading={loading} decoding="async" />
+                      <img src={cover} alt="" class={imageClass} loading={loading} decoding="async" fetchpriority={fetchPriority} />
                     ) : (
                       <Image
                         src={cover}
@@ -59,6 +63,7 @@ function formatDate(value: string): string {
                         sizes={lead ? "(max-width: 1100px) 85vw, 460px" : "(max-width: 520px) 35vw, 185px"}
                         loading={loading}
                         decoding="async"
+                        fetchpriority={fetchPriority}
                       />
                     )}
                   </div>
