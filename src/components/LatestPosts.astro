@@ -23,13 +23,14 @@ function formatDate(value: string): string {
   return date.toLocaleDateString("en-US", {
     year: "numeric",
     month: "short",
-    day: "2-digit"
+    day: "2-digit",
+    timeZone: "UTC"
   });
 }
 ---
 
 <section class="home-section">
-  <h2>Latest Posts</h2>
+  <h2>Recently Added</h2>
   {
     latest.length === 0 ? (
       <p>No recent posts.</p>
@@ -50,7 +51,7 @@ function formatDate(value: string): string {
               <span class="publication-tag">{item.publication}</span>
             ) : null}
             {item.date ? (
-              <span class="latest-date">{formatDate(item.date)}</span>
+              <time class="latest-date" datetime={item.date}>{formatDate(item.date)}</time>
             ) : null}
           </li>
         ))}

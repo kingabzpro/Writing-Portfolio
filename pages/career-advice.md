@@ -95,7 +95,7 @@ A collection of resources, tutorials, and articles about Career Advice.
 - [System Design Interview Questions: A Handy Collection](https://www.kdnuggets.com/system-design-interview-questions-a-handy-collection)
 - [26 Data Science Interview Questions You Should Know](https://www.kdnuggets.com/26-data-science-interview-questions-you-should-know)
 - [Top 7 Essential Cheat Sheets To Ace Your Data Science Interview](https://www.kdnuggets.com/top-7-essential-cheat-sheets-to-ace-your-data-science-interview)
-- [28 Top Data Scientist Interview Questions For All Levels](https://www.datacamp.com/blog/data-scientist-interview-questions)
+- [35 Top Data Scientist Interview Questions For All Levels](https://www.datacamp.com/blog/data-scientist-interview-questions)
 - [Statistics Cheat Sheets to Get Before Your Job Interview](https://www.statology.org/statistics-cheat-sheets-job-interview/)
 - [ChatGPT for Data Science Interview Cheat Sheet](https://www.kdnuggets.com/2023/06/chatgpt-data-science-interviews-cheat-sheet.html)
 - [10 Most Asked Data Science Interview Questions](https://www.statology.org/10-most-asked-data-science-interview-questions/)

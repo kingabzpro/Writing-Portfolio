@@ -4,6 +4,7 @@ A collection of resources, tutorials, and articles about Large Language Models (
 
 ## Articles
 
+- [See Inside an LLM: Visualize Mixture-of-Experts Routing with Python](https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python)
 - [How to Run Inkling 2 Mini Locally on an RTX 3090 Using Unsloth Studio](https://www.kdnuggets.com/how-to-run-inkling-2-mini-locally-on-an-rtx-3090-using-unsloth-studio)
 - [How to Run Qwen3.8-Flash-Next Locally for Fast AI Coding on Your Gaming PC](https://www.datacamp.com/tutorial/how-to-run-qwen3-8-flash-next-locally)
 - [Can This Open-Source Model Beat AI Detectors? Let’s Test It Locally](https://www.kdnuggets.com/can-this-open-source-model-beat-ai-detectors-lets-test-it-locally)
@@ -11,6 +12,7 @@ A collection of resources, tutorials, and articles about Large Language Models (
 - [Running LLMs Locally Does Not Mean Your Data Is Safe: What Cohere’s Study Reveals](https://www.kdnuggets.com/running-llms-locally-does-not-mean-your-data-is-safe-what-coheres-study-reveals)
 - [How to Run Motif 3 Locally With DS4 and Turn It Into a Coding Agent](https://www.datacamp.com/tutorial/run-motif-3-locally-with-ds4)
 - [LMCache Tutorial: Build a Scalable KV Cache Layer for LLM Inference](https://www.datacamp.com/tutorial/lmcache-tutorial)
+- [5 Free LLM API Providers You Can Use in 2026](https://www.kdnuggets.com/5-free-llm-api-providers-you-can-use-in-2026)
 - [How to Use Unsloth Desktop for Local AI Workflows](https://www.datacamp.com/tutorial/how-to-use-unsloth-desktop)
 - [How LLM Inference Works: A Practical Guide to Serving and Optimizing Large Language Models](https://www.datacamp.com/tutorial/how-llm-inference-works)
 - [The Best GPU Cloud Providers for LLM Training and Inference](https://www.datacamp.com/blog/best-gpu-cloud-providers)

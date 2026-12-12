@@ -1,20 +1,23 @@
 [
   {
-    "title": "How to Run Inkling 2 Mini Locally on an RTX 3090 Using Unsloth Studio",
-    "url": "https://www.kdnuggets.com/how-to-run-inkling-2-mini-locally-on-an-rtx-3090-using-unsloth-studio",
-    "date": "2026-11-24",
-    "publication": "KDnuggets"
+    "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+    "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+    "date": "2026-12-08",
+    "publication": "KDnuggets",
+    "imageUrl": "https://www.kdnuggets.com/wp-content/uploads/awan_getting_started_gemini_4_carbon_api_practical_python_tutorial_1.png"
   },
   {
-    "title": "7 Most Downloaded AI Models on Hugging Face",
-    "url": "https://www.kdnuggets.com/7-most-downloaded-ai-models-on-hugging-face",
-    "date": "2026-11-24",
-    "publication": "KDnuggets"
+    "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+    "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+    "date": "2026-12-07",
+    "publication": "KDnuggets",
+    "imageUrl": "https://www.kdnuggets.com/wp-content/uploads/awan_scrape_images_pdfs_videos_python_2_lines_2.png"
   },
   {
-    "title": "How to Run Qwen3.8-Flash-Next Locally for Fast AI Coding on Your Gaming PC",
-    "url": "https://www.datacamp.com/tutorial/how-to-run-qwen3-8-flash-next-locally",
-    "date": "2026-11-24",
-    "publication": "DataCamp"
+    "title": "Getting Started With GLM-5.4 and ZCode 4.0: A Complete Guide",
+    "url": "https://www.datacamp.com/tutorial/glm-5-4-tutorial",
+    "date": "2026-11-27",
+    "publication": "DataCamp",
+    "imageUrl": "https://media.datacamp.com/cms/c67d6ee5e52df1c51682a8e0d2491f72.png?w=802"
   }
 ]

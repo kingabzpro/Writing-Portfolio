@@ -161,25 +161,26 @@ const allStructuredData = [...baseStructuredData, ...structuredDataItems];
     <header class="site-header">
       <div class="inner">
         <a href="/" class="logo-link">
-          <h1>{SITE.title}</h1>
+          <span>{SITE.title}</span>
         </a>
-        <div class="header-actions">
+        <nav class="header-actions" aria-label="Site navigation">
+          <a class="header-link" href={Astro.url.pathname === "/" ? "#search-articles" : "/#search-articles"}>Explore</a>
+          <a class="header-link" href="/pages/contact/" aria-current={Astro.url.pathname === "/pages/contact/" ? "page" : undefined}>Contact</a>
           <a
             href="https://linkedin.com/in/1abidaliawan"
             class="button social-btn"
             target="_blank"
             rel="noreferrer"
           >
-            <small>Follow me on</small>
             <span>LinkedIn</span>
           </a>
-        </div>
+        </nav>
       </div>
     </header>
 
     <div id="content-wrapper">
       <div class="inner grid-layout">
-        <main id="main-content">
+        <main id="main-content" tabindex="-1">
           <slot />
         </main>
         <Sidebar />

@@ -73,55 +73,64 @@ const structuredData = faqStructuredData
 ---
 
 <BaseLayout title={pageTitle} description={page.description} pathname={page.url} structuredData={structuredData}>
-  <article class="markdown-content" set:html={page.html} data-top-item-limit={topItemLimit}></article>
+  <article class="markdown-content" set:html={page.html}></article>
   <script is:inline define:vars={{ topItemLimit }}>
     const initCollapsibleLists = () => {
       const article = document.querySelector(".markdown-content");
       if (!article) return;
 
-      const setCollapsedLabel = (button, hiddenCount) => {
-        button.textContent = `Show ${hiddenCount} more`;
-      };
-
-      const setExpandedLabel = (button) => {
-        button.textContent = "Show less";
-      };
-
+      const batchSize = 20;
       const lists = article.querySelectorAll("ul, ol");
-      for (const list of lists) {
+      for (const [index, list] of lists.entries()) {
         if (list.dataset.collapsibleReady === "true") continue;
 
         const items = Array.from(list.children).filter((child) => child.tagName === "LI");
         if (items.length <= topItemLimit) continue;
 
         list.dataset.collapsibleReady = "true";
-        const hiddenCount = items.length - topItemLimit;
-
-        for (const item of items.slice(topItemLimit)) {
-          item.classList.add("list-item-hidden");
-        }
+        list.id ||= `archive-list-${index + 1}`;
+        let visibleCount = topItemLimit;
 
         const button = document.createElement("button");
         button.type = "button";
         button.className = "list-toggle-btn";
-        button.setAttribute("aria-expanded", "false");
-        setCollapsedLabel(button, hiddenCount);
+        button.setAttribute("aria-controls", list.id);
+        const status = document.createElement("p");
+        status.className = "archive-status";
+        status.setAttribute("role", "status");
+
+        function updateList() {
+          for (const [itemIndex, item] of items.entries()) {
+            if (itemIndex < visibleCount) item.removeAttribute("hidden");
+            else item.setAttribute("hidden", "until-found");
+          }
+          const remaining = items.length - visibleCount;
+          button.textContent = remaining ? `Show ${Math.min(remaining, batchSize)} more` : "Show fewer";
+          status.textContent = `Showing ${visibleCount} of ${items.length} articles`;
+        }
 
         button.addEventListener("click", () => {
-          const expanded = button.getAttribute("aria-expanded") === "true";
-          for (const item of items.slice(topItemLimit)) {
-            item.classList.toggle("list-item-hidden", expanded);
-          }
-
-          button.setAttribute("aria-expanded", expanded ? "false" : "true");
-          if (expanded) {
-            setCollapsedLabel(button, hiddenCount);
-          } else {
-            setExpandedLabel(button);
+          const previousCount = visibleCount;
+          visibleCount = visibleCount === items.length
+            ? topItemLimit
+            : Math.min(visibleCount + batchSize, items.length);
+          updateList();
+          if (visibleCount > previousCount) {
+            const firstNewItem = items[previousCount];
+            firstNewItem.tabIndex = -1;
+            (firstNewItem.querySelector("a") ?? firstNewItem).focus();
           }
         });
 
-        list.insertAdjacentElement("afterend", button);
+        list.addEventListener("beforematch", (event) => {
+          const itemIndex = items.indexOf(event.target);
+          if (itemIndex < visibleCount) return;
+          visibleCount = itemIndex + 1;
+          updateList();
+        });
+
+        list.after(status, button);
+        updateList();
       }
     };
 
