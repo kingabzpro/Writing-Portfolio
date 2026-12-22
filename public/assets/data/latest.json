@@ -1,23 +1,23 @@
 [
   {
-    "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
-    "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
-    "date": "2026-12-08",
+    "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
+    "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
+    "date": "2026-12-22",
     "publication": "KDnuggets",
-    "imageUrl": "/assets/images/latest/gemini-carbon-kdnuggets.webp"
+    "imageUrl": "/assets/images/latest/ai-engineering-courses-kdnuggets.webp"
   },
   {
-    "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
-    "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
-    "date": "2026-12-07",
-    "publication": "KDnuggets",
-    "imageUrl": "/assets/images/latest/scrape-media-kdnuggets.webp"
-  },
-  {
-    "title": "Getting Started With GLM-5.4 and ZCode 4.0: A Complete Guide",
-    "url": "https://www.datacamp.com/tutorial/glm-5-4-tutorial",
-    "date": "2026-11-27",
+    "title": "How to Use Claude Responsibly at Work",
+    "url": "https://www.datacamp.com/tutorial/how-to-use-claude-responsibly-at-work",
+    "date": "2026-12-21",
     "publication": "DataCamp",
-    "imageUrl": "/assets/images/latest/glm-zcode-datacamp.webp"
+    "imageUrl": "/assets/images/latest/claude-at-work-datacamp.webp"
+  },
+  {
+    "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+    "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+    "date": "2026-12-21",
+    "publication": "KDnuggets",
+    "imageUrl": "/assets/images/latest/quantum-encryption-kdnuggets.webp"
   }
 ]
