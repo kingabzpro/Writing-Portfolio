@@ -36,6 +36,12 @@
     "publication": "DataCamp"
   },
   {
+    "title": "10 Best Time Series Foundation Models for Forecasting in 2027",
+    "url": "https://www.datacamp.com/blog/best-time-series-foundation-models",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "10 ChatGPT Plugins for Data Science Cheat Sheet",
     "url": "https://www.kdnuggets.com/2023/06/10-chatgpt-plugins-data-science-cheat-sheet.html",
     "category": "Cheat Sheets",
@@ -1038,6 +1044,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
+    "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
+    "category": "Career Advice",
+    "publication": "KDnuggets"
+  },
+  {
     "title": "7 Free Data Science Platform for Beginners",
     "url": "https://www.kdnuggets.com/7-free-data-science-platform-for-beginners",
     "category": "Data Science",
@@ -1102,6 +1114,12 @@
     "url": "https://www.kdnuggets.com/7-high-paying-freelancing-jobs-in-2025",
     "category": "Career Advice",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "7 Lessons From xQc’s Vibe Coding Sessions: An AI Engineer’s Perspective",
+    "url": "https://www.datacamp.com/blog/lessons-from-xqc-vibe-coding-sessions",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
   },
   {
     "title": "7 MLOPs Projects for Beginners",
@@ -1410,6 +1428,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+    "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "KDnuggets"
+  },
+  {
     "title": "Accelerate Machine Learning Model Serving with FastAPI and Redis Caching",
     "url": "https://www.kdnuggets.com/accelerate-machine-learning-model-serving-with-fastapi-and-redis-caching",
     "category": "Machine Learning Operations (MLOps)",
@@ -1696,6 +1720,12 @@
     "url": "https://www.datacamp.com/tutorial/building-with-gemini-3-1-pro-coding-agent-tutorial",
     "category": "Artificial Intelligence (AI)",
     "publication": "DataCamp"
+  },
+  {
+    "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
+    "url": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "KDnuggets"
   },
   {
     "title": "Can This Open-Source Model Beat AI Detectors? Let’s Test It Locally",
@@ -2946,6 +2976,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "How to Use Claude Responsibly at Work",
+    "url": "https://www.datacamp.com/tutorial/how-to-use-claude-responsibly-at-work",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "How to Use DeepSeek Janus-Pro Locally",
     "url": "https://www.datacamp.com/tutorial/how-to-use-deepseek-janus-pro-locally",
     "category": "Artificial Intelligence (AI)",
@@ -4110,6 +4146,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "This 27B AI Coding Model Is Smaller Than 6GB",
+    "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
+    "category": "Large Language Models (LLMs)",
+    "publication": "KDnuggets"
+  },
+  {
     "title": "This Python Library Can Run Pandas Workloads Up to 20x Faster",
     "url": "https://www.kdnuggets.com/this-python-library-can-run-pandas-workloads-up-to-20x-faster",
     "category": "Python",
@@ -4978,6 +5020,12 @@
     "url": "https://www.datacamp.com/tutorial/windsurf-ai-agentic-code-editor",
     "category": "Programming",
     "publication": "DataCamp"
+  },
+  {
+    "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+    "url": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "KDnuggets"
   },
   {
     "title": "vLLM D3 Tutorial: Run AI Decision Models Locally with Python",

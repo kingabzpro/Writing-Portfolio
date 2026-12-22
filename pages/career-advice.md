@@ -121,6 +121,7 @@ A collection of resources, tutorials, and articles about Career Advice.
 
 ## Free Courses
 
+- [7 Free Courses to Learn AI Engineering Over the Holiday Break](https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break)
 - [5 Free Courses to Learn AI Engineering](https://www.kdnuggets.com/5-free-courses-to-learn-ai-engineering)
 - [5 Free Zoomcamps From Data Pipelines to AI Agents](https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents)
 - [5 Free Microsoft GitHub Courses to Learn Data Science and Artificial Intelligence](https://www.kdnuggets.com/5-free-microsoft-github-courses-to-learn-data-science-and-artificial-intelligence)

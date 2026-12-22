@@ -9,6 +9,11 @@ A collection of resources, tutorials, and articles about Artificial Intelligence
 
 ## Articles
 
+- [How to Use Claude Responsibly at Work](https://www.datacamp.com/tutorial/how-to-use-claude-responsibly-at-work)
+- [AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?](https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready)
+- [You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing](https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing)
+- [7 Lessons From xQc’s Vibe Coding Sessions: An AI Engineer’s Perspective](https://www.datacamp.com/blog/lessons-from-xqc-vibe-coding-sessions)
+- [Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment](https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment)
 - [7 Real-Time AI Models for Natural Voice Conversations](https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations)
 - [Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial](https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial)
 - [10 Best Desktop AI Apps for Getting Real Work Done in 2027](https://www.datacamp.com/blog/best-desktop-ai-apps)
