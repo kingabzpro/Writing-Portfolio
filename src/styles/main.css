@@ -154,35 +154,6 @@ a:hover {
   color: #fff;
 }
 
-.audit-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  margin-block-start: 1.1rem;
-  padding: 0.25rem 0.6rem;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--card-soft);
-  color: var(--ink-500);
-  font: inherit;
-  font-size: 0.78rem;
-  font-weight: 600;
-  text-align: left;
-  cursor: help;
-}
-
-.audit-pill:hover,
-.audit-pill[aria-expanded="true"] {
-  border-color: var(--border-strong);
-  color: var(--ink-800);
-}
-
-.audit-pill svg {
-  flex: none;
-  color: var(--ink-800);
-  color: color-mix(in oklab, var(--mint-400) 45%, var(--ink-800));
-}
-
 .audit-tooltip {
   box-sizing: border-box;
   inline-size: min(19rem, 92vw);

@@ -1,6 +1,5 @@
 ---
 import Sidebar from "../components/Sidebar.astro";
-import AuditStatus from "../components/AuditStatus.astro";
 import { SITE, buildSeo } from "../lib/seo";
 import inlineStyles from "../styles/main.css?inline";
 import fontFaces from "../assets/fonts/fonts.css?raw";
@@ -13,10 +12,9 @@ interface Props {
   image?: string;
   pathname?: string;
   structuredData?: Record<string, unknown> | Record<string, unknown>[];
-  showAuditStatus?: boolean;
 }
 
-const { title, description, image, pathname, structuredData = [], showAuditStatus = true } = Astro.props;
+const { title, description, image, pathname, structuredData = [] } = Astro.props;
 const seo = buildSeo({
   title,
   description,
@@ -188,7 +186,6 @@ const allStructuredData = [...baseStructuredData, ...structuredDataItems];
       <div class="inner grid-layout">
         <main id="main-content">
           <slot />
-          {showAuditStatus && <AuditStatus />}
         </main>
         <Sidebar />
       </div>

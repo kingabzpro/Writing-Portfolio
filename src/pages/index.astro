@@ -78,7 +78,7 @@ const homeStructuredData = {
 };
 ---
 
-<BaseLayout title={SITE.title} description={SITE.description} pathname="/" structuredData={homeStructuredData} showAuditStatus={false}>
+<BaseLayout title={SITE.title} description={SITE.description} pathname="/" structuredData={homeStructuredData}>
   <section class="author-section">
     <img
       src={authorImage.src}
@@ -168,7 +168,7 @@ const homeStructuredData = {
   <section class="cta-section">
     <div class="cta-heading">
       <h2>Stay Updated</h2>
-      <AuditStatus iconOnly />
+      <AuditStatus />
     </div>
     <p>
       Star this <a href="https://github.com/kingabzpro/Writing-Portfolio" target="_blank" rel="noreferrer">repository</a> to get notified about new updates.

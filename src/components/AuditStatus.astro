@@ -2,11 +2,6 @@
 import { Icon } from "astro-icon/components";
 import { SITE } from "../lib/seo";
 
-interface Props {
-  iconOnly?: boolean;
-}
-
-const { iconOnly = false } = Astro.props;
 const auditDate = new Intl.DateTimeFormat("en-US", {
   dateStyle: "long",
   timeZone: "UTC"
@@ -15,21 +10,18 @@ const auditDate = new Intl.DateTimeFormat("en-US", {
 
 <button
   id="audit-pill"
-  class={iconOnly ? "cta-audit" : "audit-pill"}
+  class="cta-audit"
   type="button"
   {...{ interestfor: "audit-tooltip" }}
   popovertarget="audit-tooltip"
   popovertargetaction="show"
-  aria-label={iconOnly ? `Audited on ${auditDate}` : undefined}
+  aria-label={`Audited on ${auditDate}`}
   aria-expanded="false"
 >
-  <Icon name={iconOnly ? "fa6-solid:check" : "fa6-solid:circle-check"} size={iconOnly ? 16 : 13} aria-hidden="true" />
-  {!iconOnly && <span>Audited on <time datetime={SITE.auditedOn}>{auditDate}</time></span>}
+  <Icon name="fa6-solid:check" size={16} aria-hidden="true" />
 </button>
 <div id="audit-tooltip" class="audit-tooltip" popover="hint" role="tooltip">
-  {iconOnly && (
-    <strong class="audit-tooltip-date">Audited on <time datetime={SITE.auditedOn}>{auditDate}</time></strong>
-  )}
+  <strong class="audit-tooltip-date">Audited on <time datetime={SITE.auditedOn}>{auditDate}</time></strong>
   Audited by Codex using Olostep’s web search and web scraping MCP.
 </div>
 
