@@ -5,6 +5,9 @@ export const SITE = {
   url: "https://abid.work",
   image: "/assets/images/author.jpg",
   authorName: "Abid Ali Awan",
+  updatedOn: "2026-12-26",
+  auditedOn: "2026-12-26",
+  copyrightYear: 2027,
   socialLinks: [
     // Canonical Knowledge Graph anchor — Wikidata QID (primary reconciliation signal)
     "https://www.wikidata.org/wiki/Q140438501",

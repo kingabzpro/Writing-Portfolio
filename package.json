@@ -14,9 +14,11 @@
   "dependencies": {
     "@iconify-json/fa6-brands": "^1.2.6",
     "@iconify-json/fa6-solid": "^1.2.4",
+    "@oddbird/popover-polyfill": "^0.7.3",
     "astro": "^7.5.1",
     "astro-icon": "^1.2.0",
     "gray-matter": "^4.0.3",
+    "interestfor": "^1.0.14",
     "marked": "^15.0.0"
   },
   "devDependencies": {

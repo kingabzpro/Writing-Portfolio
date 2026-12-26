@@ -154,6 +154,70 @@ a:hover {
   color: #fff;
 }
 
+.audit-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-block-start: 1.1rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card-soft);
+  color: var(--ink-500);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: help;
+}
+
+.audit-pill:hover,
+.audit-pill[aria-expanded="true"] {
+  border-color: var(--border-strong);
+  color: var(--ink-800);
+}
+
+.audit-pill svg {
+  flex: none;
+  color: var(--ink-800);
+  color: color-mix(in oklab, var(--mint-400) 45%, var(--ink-800));
+}
+
+.audit-tooltip {
+  box-sizing: border-box;
+  inline-size: min(19rem, 92vw);
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  color: var(--ink-950);
+  box-shadow: var(--shadow-soft);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+@supports (position-area: block-start span-inline-end) {
+  .audit-tooltip {
+    inset: auto;
+    margin: 0;
+    position-area: block-start span-inline-end;
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+  }
+}
+
+@supports not (position-area: block-start span-inline-end) {
+  .audit-tooltip {
+    inset: auto auto var(--audit-bottom) clamp(4vw, var(--audit-left), calc(96vw - min(19rem, 92vw)));
+    margin: 0;
+  }
+}
+
+@supports not selector(:popover-open) {
+  .audit-tooltip:not(.\:popover-open) {
+    display: none;
+  }
+}
+
 .button {
   display: inline-flex;
   gap: 0.45rem;
