@@ -196,6 +196,10 @@ a:hover {
   line-height: 1.45;
 }
 
+.audit-tooltip-date {
+  display: block;
+}
+
 @supports (position-area: block-start span-inline-end) {
   .audit-tooltip {
     inset: auto;
@@ -809,6 +813,39 @@ a:hover {
 .cta-section h2,
 .cta-section h3 {
   color: #f9fcff;
+}
+
+.cta-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.cta-audit {
+  display: grid;
+  flex: none;
+  place-items: center;
+  inline-size: 2.125rem;
+  block-size: 2.125rem;
+  padding: 0;
+  border: 1px solid var(--mint-400);
+  border-color: color-mix(in oklab, var(--mint-400) 65%, transparent);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--mint-400);
+  cursor: help;
+}
+
+.cta-audit:hover,
+.cta-audit[aria-expanded="true"] {
+  border-color: var(--mint-400);
+  background: color-mix(in oklab, var(--mint-400) 12%, transparent);
+}
+
+.cta-audit:focus-visible {
+  border-radius: 50%;
+  outline-color: var(--mint-400);
 }
 
 .cta-section p {

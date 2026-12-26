@@ -1,6 +1,6 @@
 ---
 import Sidebar from "../components/Sidebar.astro";
-import { Icon } from "astro-icon/components";
+import AuditStatus from "../components/AuditStatus.astro";
 import { SITE, buildSeo } from "../lib/seo";
 import inlineStyles from "../styles/main.css?inline";
 import fontFaces from "../assets/fonts/fonts.css?raw";
@@ -13,13 +13,10 @@ interface Props {
   image?: string;
   pathname?: string;
   structuredData?: Record<string, unknown> | Record<string, unknown>[];
+  showAuditStatus?: boolean;
 }
 
-const { title, description, image, pathname, structuredData = [] } = Astro.props;
-const auditDate = new Intl.DateTimeFormat("en-US", {
-  dateStyle: "long",
-  timeZone: "UTC"
-}).format(new Date(SITE.auditedOn));
+const { title, description, image, pathname, structuredData = [], showAuditStatus = true } = Astro.props;
 const seo = buildSeo({
   title,
   description,
@@ -191,57 +188,10 @@ const allStructuredData = [...baseStructuredData, ...structuredDataItems];
       <div class="inner grid-layout">
         <main id="main-content">
           <slot />
-          <button
-            id="audit-pill"
-            class="audit-pill"
-            type="button"
-            {...{ interestfor: "audit-tooltip" }}
-            popovertarget="audit-tooltip"
-            popovertargetaction="show"
-            aria-expanded="false"
-          >
-            <Icon name="fa6-solid:circle-check" size={13} aria-hidden="true" />
-            <span>Audited on <time datetime={SITE.auditedOn}>{auditDate}</time></span>
-          </button>
-          <div id="audit-tooltip" class="audit-tooltip" popover="hint" role="tooltip">
-            Audited by Codex using Olostep’s web search and web scraping MCP.
-          </div>
+          {showAuditStatus && <AuditStatus />}
         </main>
         <Sidebar />
       </div>
     </div>
   </body>
 </html>
-
-<script>
-  const pill = document.querySelector<HTMLButtonElement>("#audit-pill");
-  const tooltip = document.querySelector<HTMLElement>("#audit-tooltip");
-
-  if (pill && tooltip) {
-    tooltip.addEventListener("toggle", (event) => {
-      pill.setAttribute("aria-expanded", String((event as ToggleEvent).newState === "open"));
-    });
-
-    if (!("popover" in HTMLElement.prototype)) {
-      await import("@oddbird/popover-polyfill");
-    }
-
-    const supportsHint = tooltip.popover === "hint";
-    const supportsAnchoring = CSS.supports("position-area: block-start span-inline-end");
-    if (!supportsHint || !supportsAnchoring) {
-      tooltip.addEventListener("beforetoggle", (event) => {
-        if ((event as ToggleEvent).newState !== "open") return;
-        if (!supportsHint) tooltip.popover = "auto";
-        if (!supportsAnchoring) {
-          const { top, left } = pill.getBoundingClientRect();
-          tooltip.style.setProperty("--audit-bottom", `${window.innerHeight - top}px`);
-          tooltip.style.setProperty("--audit-left", `${left}px`);
-        }
-      });
-    }
-
-    if (!("interestForElement" in HTMLButtonElement.prototype)) {
-      await import("interestfor");
-    }
-  }
-</script>
