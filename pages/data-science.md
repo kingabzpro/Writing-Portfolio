@@ -77,6 +77,8 @@ A collection of resources, tutorials, and articles about Data Science.
 - [How to Concatenate in Tableau Tutorial](https://www.datacamp.com/tutorial/how-to-concatenate-in-tableau-tutorial)
 - [How to Create a Dashboard in Tableau](https://www.datacamp.com/tutorial/tableau-dashboard-tutorial)
 - [How to Import Data Into R: A Complete Guide](https://www.datacamp.com/tutorial/r-data-import-tutorial)
+- [The Beginner’s Guide to Data Science](https://pub.towardsai.net/the-beginners-guide-to-data-science-70a02f5a0ea3)
+- [Recycled Energy Saved in Singapore - A Data Analysis Project](https://towardsdatascience.com/annual-recycled-energy-saved-in-singapore-2d6bad49bfb2/)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

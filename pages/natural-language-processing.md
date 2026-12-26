@@ -19,6 +19,8 @@ A collection of resources, tutorials, and articles about Natural Language Proces
 - [Malawi News Classification -An NLP Project](https://www.analyticsvidhya.com/blog/2021/08/malawi-news-classification-an-nlp-project)
 - [Training BERT Text Classifier on Tensor Processing Unit](https://towardsdatascience.com/training-bert-text-classifier-on-tensor-processing-unit-ce0adc8ae449/)
 - [Tokenization in NLP: How It Works, Challenges, and Use Cases](https://www.datacamp.com/blog/what-is-tokenization)
+- [Machine Translation on low resource languages](https://towardsdatascience.com/machine-translation-on-low-resource-languages-65cb268fcab1/)
+- [Simple Machine Translation: Yoruba to English](https://towardsdatascience.com/simple-machine-translation-yoruba-to-english-1b958ccdc8a1/)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

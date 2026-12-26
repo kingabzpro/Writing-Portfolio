@@ -1470,6 +1470,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "AI Product Business Proposal: Early Detection of Breast Cancer",
+    "url": "https://medium.com/geekculture/ai-product-business-proposal-34ee3b5a2fe1",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "Medium"
+  },
+  {
     "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
     "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
     "category": "Artificial Intelligence (AI)",
@@ -1498,6 +1504,12 @@
     "url": "https://www.olostep.com/blog/agentic-market-research-olostep",
     "category": "Artificial Intelligence (AI)",
     "publication": "Olostep"
+  },
+  {
+    "title": "Always Create Three Resumes for Data Science Jobs",
+    "url": "https://pub.towardsai.net/always-create-three-r%C3%A9sum%C3%A9-for-data-science-jobs-177601b4abb7",
+    "category": "Career Advice",
+    "publication": "Towardsai"
   },
   {
     "title": "An Introduction to Papers With Code",
@@ -1768,6 +1780,12 @@
     "url": "https://www.datacamp.com/tutorial/building-mcp-server-client-fastmcp",
     "category": "Artificial Intelligence (AI)",
     "publication": "DataCamp"
+  },
+  {
+    "title": "Building vs Contracting MLOps Teams: Which Path is Right for Your Business?",
+    "url": "https://nexusml.co/blog/hiring-vs-contracting-mlops-teams/",
+    "category": "Machine Learning Operations (MLOps)",
+    "publication": "Nexusml"
   },
   {
     "title": "Building with Gemini 3.1 Pro: The Ultimate Coding Agent Tutorial",
@@ -2398,6 +2416,12 @@
     "url": "https://www.kdnuggets.com/gemma-3n-smarter-faster-and-offline-ready",
     "category": "Artificial Intelligence (AI)",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "Generate Realistic Faces in Stable Diffusion",
+    "url": "https://machinelearningmastery.com/generate-realistic-faces/",
+    "category": "Computer Vision",
+    "publication": "Machinelearningmastery"
   },
   {
     "title": "Generative AI with Large Language Models: Hands-On Training",
@@ -3186,6 +3210,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "Introduction to AutoML: Automating Machine Learning Workflows",
+    "url": "https://machinelearningmastery.com/introduction-to-automl-automating-machine-learning-workflows/",
+    "category": "Machine Learning (ML)",
+    "publication": "Machinelearningmastery"
+  },
+  {
     "title": "Introduction to ChatGPT Next Web (NextChat)",
     "url": "https://www.datacamp.com/tutorial/introduction-to-chatgpt-next-web-nextchat",
     "category": "Large Language Models (LLMs)",
@@ -3394,6 +3424,12 @@
     "url": "https://www.kdnuggets.com/2023/05/machine-learning-chatgpt-cheat-sheet.html",
     "category": "Cheat Sheets",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "Machine Translation on low resource languages",
+    "url": "https://towardsdatascience.com/machine-translation-on-low-resource-languages-65cb268fcab1/",
+    "category": "Natural Language Processing (NLP)",
+    "publication": "Towards Data Science"
   },
   {
     "title": "Malawi News Classification -An NLP Project",
@@ -3756,6 +3792,12 @@
     "publication": "DataCamp"
   },
   {
+    "title": "Recycled Energy Saved in Singapore - A Data Analysis Project",
+    "url": "https://towardsdatascience.com/annual-recycled-energy-saved-in-singapore-2d6bad49bfb2/",
+    "category": "Data Science",
+    "publication": "Towards Data Science"
+  },
+  {
     "title": "Reinforcement Learning for Newbies",
     "url": "https://www.kdnuggets.com/2022/05/reinforcement-learning-newbies.html",
     "category": "Machine Learning (ML)",
@@ -3793,7 +3835,7 @@
   },
   {
     "title": "Run Gemma 3 Locally Using Open WebUI",
-    "url": "https://skillenai.com/competition-post/run-gemma-3-locally-using-open-webui/",
+    "url": "https://skillenai.com/2025/03/15/run-gemma-3-locally-using-open-webui",
     "category": "Large Language Models (LLMs)",
     "publication": "Skillenai"
   },
@@ -3955,7 +3997,7 @@
   },
   {
     "title": "Securing Your FastAPI ML Application",
-    "url": "https://nexusml.co/blog/securing_fastapi_ml_application/",
+    "url": "https://nexusml.co/blog/securing-fastapi-ml-application/",
     "category": "Machine Learning Operations (MLOps)",
     "publication": "Nexusml"
   },
@@ -3987,6 +4029,12 @@
     "title": "Simple Image Classification Using FastAI.jl",
     "url": "https://towardsdatascience.com/simple-image-classification-using-fastai-jl-83960d1d2ce1/",
     "category": "Computer Vision",
+    "publication": "Towards Data Science"
+  },
+  {
+    "title": "Simple Machine Translation: Yoruba to English",
+    "url": "https://towardsdatascience.com/simple-machine-translation-yoruba-to-english-1b958ccdc8a1/",
+    "category": "Natural Language Processing (NLP)",
     "publication": "Towards Data Science"
   },
   {
@@ -4126,6 +4174,12 @@
     "url": "https://www.kdnuggets.com/top-8-ai-search-engine-that-you-should-replace-with-google",
     "category": "Artificial Intelligence (AI)",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "The Beginner’s Guide to Data Science",
+    "url": "https://pub.towardsai.net/the-beginners-guide-to-data-science-70a02f5a0ea3",
+    "category": "Data Science",
+    "publication": "Towardsai"
   },
   {
     "title": "The Best Agentic AI Browsers to Look For in 2026",
@@ -4305,6 +4359,12 @@
     "title": "The Story of the Women in Data Science (WiDS) Datathon",
     "url": "https://www.kdnuggets.com/2022/01/story-women-data-science-wids-datathon.html",
     "category": "Data Science",
+    "publication": "KDnuggets"
+  },
+  {
+    "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+    "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+    "category": "Artificial Intelligence (AI)",
     "publication": "KDnuggets"
   },
   {
@@ -4632,6 +4692,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "Top 5 Machine Learning Competitive Platforms in 2021",
+    "url": "https://pub.towardsai.net/top-5-machine-learning-competitive-platforms-in-2021-feffe4c3773",
+    "category": "Career Advice",
+    "publication": "Towardsai"
+  },
+  {
     "title": "Top 5 NLP Cheat Sheets for Beginners to Professional",
     "url": "https://www.kdnuggets.com/2022/12/top-5-nlp-cheat-sheets-beginners-professional.html",
     "category": "Natural Language Processing (NLP)",
@@ -4834,6 +4900,12 @@
     "url": "https://www.kdnuggets.com/2022/03/top-data-science-tools-2022.html",
     "category": "Data Science",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "Top Free Data Science Learning Platforms",
+    "url": "https://pub.towardsai.net/top-free-data-science-learning-platforms-42eef434fd",
+    "category": "Career Advice",
+    "publication": "Towardsai"
   },
   {
     "title": "Top Free Git GUI Clients for Beginners",
@@ -5274,6 +5346,18 @@
     "publication": "DataCamp"
   },
   {
+    "title": "What is the Cost of Sanity for a Data Scientist?",
+    "url": "https://medium.com/geekculture/what-is-the-cost-of-sanity-for-a-data-scientist-12a5d78f3b4b",
+    "category": "Career Advice",
+    "publication": "Medium"
+  },
+  {
+    "title": "When Management Asks You To Produce an AI Magic",
+    "url": "https://pub.towardsai.net/data-visualization-71a54e8bd038",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "Towardsai"
+  },
+  {
     "title": "Why DeepSeek-V4.1-Flash Is Such an Exciting Open Model Release",
     "url": "https://www.kdnuggets.com/why-deepseek-v4-1-flash-is-such-an-exciting-open-model-release",
     "category": "Artificial Intelligence (AI)",
@@ -5290,6 +5374,12 @@
     "url": "https://www.kdnuggets.com/2023/07/duckdb-getting-popular.html",
     "category": "SQL",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "Why my generative model is depressive?",
+    "url": "https://medium.com/geekculture/why-my-generative-model-is-depressive-91ef44355ced",
+    "category": "Machine Learning (ML)",
+    "publication": "Medium"
   },
   {
     "title": "Will DeepMind’s AlphaCode Replace Programmers?",

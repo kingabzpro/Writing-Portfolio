@@ -70,10 +70,14 @@ A collection of resources, tutorials, and articles about Career Advice.
 - [How To Find The Best Data Science Remote Jobs](https://abidaliawan.medium.com/how-to-find-the-best-data-science-remote-jobs-a122f22f2f97)
 - [How to Ace Data Scientist Professional Certificate Exam](https://www.kdnuggets.com/2023/08/ace-data-scientist-professional-certificate.html)
 - [7 Platforms for Getting High Paying Data Science Jobs](https://www.kdnuggets.com/7-platforms-for-getting-high-paying-data-science-jobs)
+- [What is the Cost of Sanity for a Data Scientist?](https://medium.com/geekculture/what-is-the-cost-of-sanity-for-a-data-scientist-12a5d78f3b4b)
+- [Always Create Three Resumes for Data Science Jobs](https://pub.towardsai.net/always-create-three-r%C3%A9sum%C3%A9-for-data-science-jobs-177601b4abb7)
 
 ## Guides
 
 - [Collection of Guides on Mastering SQL, Python, Data Cleaning, Data Wrangling, and Exploratory Data Analysis](https://www.kdnuggets.com/collection-of-guides-on-mastering-sql-python-data-cleaning-data-wrangling-and-exploratory-data-analysis)
+- [Top 5 Machine Learning Competitive Platforms in 2021](https://pub.towardsai.net/top-5-machine-learning-competitive-platforms-in-2021-feffe4c3773)
+- [Top Free Data Science Learning Platforms](https://pub.towardsai.net/top-free-data-science-learning-platforms-42eef434fd)
 
 ## Portfolio and Resume
 

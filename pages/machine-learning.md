@@ -84,6 +84,8 @@ A collection of resources, tutorials, and articles about Machine Learning (ML).
 - [What Is Deep Learning? A Tutorial for Beginners](https://www.datacamp.com/tutorial/tutorial-deep-learning-tutorial)
 - [Naive Bayes Classification Tutorial using Scikit-learn](https://www.datacamp.com/tutorial/naive-bayes-scikit-learn)
 - [Introduction to t-SNE](https://www.datacamp.com/tutorial/introduction-t-sne)
+- [Introduction to AutoML: Automating Machine Learning Workflows](https://machinelearningmastery.com/introduction-to-automl-automating-machine-learning-workflows/)
+- [Why my generative model is depressive?](https://medium.com/geekculture/why-my-generative-model-is-depressive-91ef44355ced)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

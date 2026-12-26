@@ -9,6 +9,7 @@ A collection of resources, tutorials, and articles about Artificial Intelligence
 
 ## Articles
 
+- [The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer](https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer)
 - [How to Use Claude Responsibly at Work](https://www.datacamp.com/tutorial/how-to-use-claude-responsibly-at-work)
 - [AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?](https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready)
 - [You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing](https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing)
@@ -216,6 +217,8 @@ A collection of resources, tutorials, and articles about Artificial Intelligence
 - [Top 10 AI Decision Models in 2026: Open-Source and Proprietary Models Compared](https://www.datacamp.com/blog/top-ai-decision-models)
 - [What is Cognitive Computing?](https://www.datacamp.com/blog/what-is-cognitive-computing)
 - [What is Algorithmic Bias?](https://www.datacamp.com/blog/what-is-algorithmic-bias)
+- [AI Product Business Proposal: Early Detection of Breast Cancer](https://medium.com/geekculture/ai-product-business-proposal-34ee3b5a2fe1)
+- [When Management Asks You To Produce an AI Magic](https://pub.towardsai.net/data-visualization-71a54e8bd038)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 
