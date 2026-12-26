@@ -55,6 +55,7 @@ A collection of resources, tutorials, and articles about Machine Learning Operat
 - [Deploying Your First Machine Learning API](https://towardsdatascience.com/deploying-your-first-machine-learning-api-1649236c695e/)
 - [Deploying Gradio App on Spaces Using DagsHub: A Beginner's Tutorial](https://abidaliawan.medium.com/deploying-gradio-app-on-spaces-using-dagshub-a-beginners-tutorial-a42664abcc14)
 - [Tips & Tricks of Deploying Deep Learning Webapp on Heroku Cloud](https://abidaliawan.medium.com/tips-tricks-of-deploying-deep-learning-webapp-on-heroku-cloud-80ea9063211a)
+- [25 Top MLOps Tools You Need to Know in 2026](https://www.datacamp.com/blog/top-mlops-tools)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

@@ -213,6 +213,9 @@ A collection of resources, tutorials, and articles about Artificial Intelligence
 - [5 Free AI Playgrounds For You to Try in 2024](https://www.kdnuggets.com/5-free-ai-playgrounds-for-you-to-try-in-2024)
 - [7 Essential OpenClaw Skills You Need Right Now](https://www.kdnuggets.com/7-essential-openclaw-skills-you-need-right-now)
 - [Top 5 Agent Skill Marketplaces for Building Powerful AI Agents](https://www.kdnuggets.com/top-5-agent-skill-marketplaces-for-building-powerful-ai-agents)
+- [Top 10 AI Decision Models in 2026: Open-Source and Proprietary Models Compared](https://www.datacamp.com/blog/top-ai-decision-models)
+- [What is Cognitive Computing?](https://www.datacamp.com/blog/what-is-cognitive-computing)
+- [What is Algorithmic Bias?](https://www.datacamp.com/blog/what-is-algorithmic-bias)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

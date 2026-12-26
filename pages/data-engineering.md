@@ -22,6 +22,7 @@ A collection of resources, tutorials, and articles about Data Engineering.
 - [10 Modern Data Engineering Tools](https://www.kdnuggets.com/2022/07/10-modern-data-engineering-tools.html)
 - [7 Essential Cheat Sheets for Data Engineering](https://www.kdnuggets.com/2022/12/7-essential-cheat-sheets-data-engineering.html)
 - [7 Best Cloud Database Platforms](https://www.kdnuggets.com/7-best-cloud-database-platforms)
+- [14 Essential Data Engineering Tools to Use in 2026](https://www.datacamp.com/blog/top-data-engineer-tools)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

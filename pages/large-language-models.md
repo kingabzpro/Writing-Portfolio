@@ -161,6 +161,12 @@ A collection of resources, tutorials, and articles about Large Language Models (
 - [How Watermarking Can Help Mitigate The Potential Risks Of LLMs?](https://www.kdnuggets.com/2023/03/watermarking-help-mitigate-potential-risks-llms.html)
 
 - [Free Mastery Course: Become a Large Language Model Expert](https://www.kdnuggets.com/ree-mastery-course-become-a-large-language-model-expert)
+- [How to Set Up Kimi K2.7 Code with Pi: The Ultimate AI Coding Environment](https://www.datacamp.com/tutorial/how-to-set-up-kimi-k2-7-code-with-pi-the-ultimate-ai-coding-environment)
+- [Unsloth Guide: Optimize and Speed Up LLM Fine-Tuning](https://www.datacamp.com/tutorial/unsloth-guide-optimize-and-speed-up-llm-fine-tuning)
+- [Llama.cpp 1.0 Tutorial: What's New and How to Get Started with Desktop App](https://www.datacamp.com/tutorial/llama-cpp-tutorial)
+- [11 Top Open-Source LLMs for 2026 and Their Uses](https://www.datacamp.com/blog/top-open-source-llms)
+- [LlamaIndex: Adding Personal Data to LLMs](https://www.datacamp.com/tutorial/llama-index-adding-personal-data-to-llms)
+- [What is GPT-4 and Why Does it Matter?](https://www.datacamp.com/blog/what-we-know-gpt4)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

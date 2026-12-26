@@ -72,6 +72,18 @@ A collection of resources, tutorials, and articles about Machine Learning (ML).
 - [The Common Misconceptions About Machine Learning](https://www.kdnuggets.com/2021/11/common-misconception-about-machine-learning.html)
 - [Deep learning model to predict mRNA Degradation](https://www.analyticsvidhya.com/blog/2021/09/deep-learning-model-to-predict-mrna-degradation)
 - [Gradient Descent: Design Your First Machine Learning Model](https://www.analyticsvidhya.com/blog/2021/08/gradient-descent-design-your-first-machine-learning-model)
+- [What is Bagging in Machine Learning? A Guide With Examples](https://www.datacamp.com/tutorial/what-bagging-in-machine-learning-a-guide-with-examples)
+- [What is Competitive Learning?](https://www.datacamp.com/blog/what-is-competitive-learning)
+- [What is Eager Learning?](https://www.datacamp.com/blog/what-is-eager-learning)
+- [An Introduction to Q-Learning: A Tutorial For Beginners](https://www.datacamp.com/tutorial/introduction-q-learning-beginner-tutorial)
+- [An Introduction to Papers With Code](https://www.datacamp.com/blog/introduction-papers-with-code)
+- [The Machine Learning Life Cycle Explained](https://www.datacamp.com/blog/machine-learning-lifecycle-explained)
+- [33 Machine Learning Projects for All Levels in 2026](https://www.datacamp.com/blog/machine-learning-projects-for-all-levels)
+- [A Comprehensive Introduction to Graph Neural Networks (GNNs)](https://www.datacamp.com/tutorial/comprehensive-introduction-graph-neural-networks-gnns-tutorial)
+- [Recurrent Neural Network Tutorial (RNN)](https://www.datacamp.com/tutorial/tutorial-for-recurrent-neural-network)
+- [What Is Deep Learning? A Tutorial for Beginners](https://www.datacamp.com/tutorial/tutorial-deep-learning-tutorial)
+- [Naive Bayes Classification Tutorial using Scikit-learn](https://www.datacamp.com/tutorial/naive-bayes-scikit-learn)
+- [Introduction to t-SNE](https://www.datacamp.com/tutorial/introduction-t-sne)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

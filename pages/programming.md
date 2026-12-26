@@ -50,6 +50,9 @@ A collection of resources, tutorials, and articles about Programming.
 - [14 Essential Git Commands for Data Scientists](https://www.kdnuggets.com/2022/06/14-essential-git-commands-data-scientists.html)
 - [Master The Art Of Command Line With This GitHub Repository](https://www.kdnuggets.com/master-the-art-of-command-line-with-this-github-repository)
 - [Top 7 Alternatives to VSCode for Data Science](https://www.kdnuggets.com/top-7-alternatives-to-vscode-for-data-science)
+- [How to Resolve Merge Conflicts in Git Tutorial](https://www.datacamp.com/tutorial/how-to-resolve-merge-conflicts-in-git-tutorial)
+- [GitHub and Git Tutorial for Beginners](https://www.datacamp.com/tutorial/github-and-git-tutorial-for-beginners)
+- [Git Install Tutorial](https://www.datacamp.com/tutorial/git-install-tutorial)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

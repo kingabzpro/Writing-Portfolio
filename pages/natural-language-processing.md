@@ -18,6 +18,7 @@ A collection of resources, tutorials, and articles about Natural Language Proces
 - [Top Free Resources To Learn ChatGPT](https://www.kdnuggets.com/2023/02/top-free-resources-learn-chatgpt.html)
 - [Malawi News Classification -An NLP Project](https://www.analyticsvidhya.com/blog/2021/08/malawi-news-classification-an-nlp-project)
 - [Training BERT Text Classifier on Tensor Processing Unit](https://towardsdatascience.com/training-bert-text-classifier-on-tensor-processing-unit-ce0adc8ae449/)
+- [Tokenization in NLP: How It Works, Challenges, and Use Cases](https://www.datacamp.com/blog/what-is-tokenization)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

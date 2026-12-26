@@ -110,6 +110,9 @@ A collection of resources, tutorials, and articles about Career Advice.
 - [5 Python Interview Questions & Answers](https://www.kdnuggets.com/2022/09/5-python-interview-questions-answers.html)
 - [12 Most Challenging Data Science Interview Questions](https://www.kdnuggets.com/2022/07/12-challenging-data-science-interview-questions.html)
 - [5 Tips for Acing Your First Data Science Interview](https://towardsdatascience.com/5-tips-for-acing-your-first-data-science-interview-dbad5b5959d7/)
+- [The 41 Top Python Interview Questions & Answers For 2026](https://www.datacamp.com/blog/top-python-interview-questions-and-answers)
+- [Top 35 Machine Learning Interview Questions For 2026](https://www.datacamp.com/blog/top-machine-learning-interview-questions)
+- [The Top 39 Data Engineering Interview Questions and Answers in 2026](https://www.datacamp.com/blog/top-21-data-engineering-interview-questions-and-answers)
 
 ## Free Books
 

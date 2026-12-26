@@ -1,5 +1,12 @@
 [
   {
+    "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+    "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+    "date": "2026-12-23",
+    "publication": "KDnuggets",
+    "imageUrl": "/assets/images/latest/nod-n8n-kdnuggets.webp"
+  },
+  {
     "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
     "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
     "date": "2026-12-22",
@@ -12,12 +19,5 @@
     "date": "2026-12-21",
     "publication": "DataCamp",
     "imageUrl": "/assets/images/latest/claude-at-work-datacamp.webp"
-  },
-  {
-    "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
-    "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
-    "date": "2026-12-21",
-    "publication": "KDnuggets",
-    "imageUrl": "/assets/images/latest/quantum-encryption-kdnuggets.webp"
   }
 ]

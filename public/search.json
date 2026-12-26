@@ -342,6 +342,12 @@
     "publication": "Firecrawl"
   },
   {
+    "title": "11 Top Open-Source LLMs for 2026 and Their Uses",
+    "url": "https://www.datacamp.com/blog/top-open-source-llms",
+    "category": "Large Language Models (LLMs)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "12 Essential Commands for Streamlit",
     "url": "https://www.kdnuggets.com/2023/01/12-essential-commands-streamlit.html",
     "category": "Python",
@@ -384,6 +390,12 @@
     "publication": "Firecrawl"
   },
   {
+    "title": "14 Essential Data Engineering Tools to Use in 2026",
+    "url": "https://www.datacamp.com/blog/top-data-engineer-tools",
+    "category": "Data Engineering",
+    "publication": "DataCamp"
+  },
+  {
     "title": "14 Essential Git Commands for Data Scientists",
     "url": "https://www.kdnuggets.com/2022/06/14-essential-git-commands-data-scientists.html",
     "category": "Programming",
@@ -402,6 +414,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "21 Essential Python Tools",
+    "url": "https://www.datacamp.com/tutorial/21-essential-python-tools",
+    "category": "Python",
+    "publication": "DataCamp"
+  },
+  {
     "title": "25 Free Books to Master SQL, Python, Data Science, Machine Learning, and Natural Language Processing",
     "url": "https://www.kdnuggets.com/25-free-books-to-master-sql-python-data-science-machine-learning-and-natural-language-processing",
     "category": "Career Advice",
@@ -412,6 +430,12 @@
     "url": "https://www.kdnuggets.com/25-free-courses-to-master-data-science-data-engineering-machine-learning-mlops-and-generative-ai",
     "category": "Career Advice",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "25 Top MLOps Tools You Need to Know in 2026",
+    "url": "https://www.datacamp.com/blog/top-mlops-tools",
+    "category": "Machine Learning Operations (MLOps)",
+    "publication": "DataCamp"
   },
   {
     "title": "26 Data Science Interview Questions You Should Know",
@@ -508,6 +532,12 @@
     "url": "https://www.kdnuggets.com/32-mcp-servers-you-need-to-check-out-now",
     "category": "Artificial Intelligence (AI)",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "33 Machine Learning Projects for All Levels in 2026",
+    "url": "https://www.datacamp.com/blog/machine-learning-projects-for-all-levels",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
   },
   {
     "title": "35 Top Data Scientist Interview Questions For All Levels",
@@ -1362,6 +1392,18 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "A Complete Guide to Data Augmentation",
+    "url": "https://www.datacamp.com/tutorial/complete-guide-data-augmentation",
+    "category": "Computer Vision",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "A Comprehensive Introduction to Graph Neural Networks (GNNs)",
+    "url": "https://www.datacamp.com/tutorial/comprehensive-introduction-graph-neural-networks-gnns-tutorial",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "A Guide to DVC and DAGsHub for Machine Learning Experiments",
     "url": "https://www.analyticsvidhya.com/blog/2021/10/a-guide-to-dvc-and-dagshub-for-machine-learning-experiments",
     "category": "Machine Learning Operations (MLOps)",
@@ -1456,6 +1498,18 @@
     "url": "https://www.olostep.com/blog/agentic-market-research-olostep",
     "category": "Artificial Intelligence (AI)",
     "publication": "Olostep"
+  },
+  {
+    "title": "An Introduction to Papers With Code",
+    "url": "https://www.datacamp.com/blog/introduction-papers-with-code",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "An Introduction to Q-Learning: A Tutorial For Beginners",
+    "url": "https://www.datacamp.com/tutorial/introduction-q-learning-beginner-tutorial",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
   },
   {
     "title": "An Introduction to SHAP Values and Machine Learning Interpretability",
@@ -1842,6 +1896,12 @@
     "publication": "Analytics Vidhya"
   },
   {
+    "title": "Creating Synthetic Data with Python Faker Tutorial",
+    "url": "https://www.datacamp.com/tutorial/creating-synthetic-data-with-python-faker-tutorial",
+    "category": "Python",
+    "publication": "DataCamp"
+  },
+  {
     "title": "Creating a Data Science Python Package Using Jupyter Notebook",
     "url": "https://towardsdatascience.com/creating-data-science-python-package-using-jupyter-notebook-6fa6e6b74a87/",
     "category": "Python",
@@ -1906,6 +1966,12 @@
     "url": "https://abidaliawan.medium.com/deploying-gradio-app-on-spaces-using-dagshub-a-beginners-tutorial-a42664abcc14",
     "category": "Machine Learning Operations (MLOps)",
     "publication": "Medium"
+  },
+  {
+    "title": "Deploying Python Functions and Prophet Forecasting Model in Tableau with TabPy",
+    "url": "https://www.datacamp.com/tutorial/tabpy-tutorial-deploying-python-functions-and-prophet-forecasting-model",
+    "category": "Data Science",
+    "publication": "DataCamp"
   },
   {
     "title": "Deploying Your First Machine Learning API",
@@ -2032,6 +2098,12 @@
     "url": "https://www.kdnuggets.com/tech-brief-everything-you-need-to-know-about-mlops",
     "category": "Books by Abid",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "Exception & Error Handling in Python",
+    "url": "https://www.datacamp.com/tutorial/exception-handling-python",
+    "category": "Python",
+    "publication": "DataCamp"
   },
   {
     "title": "Export Your ML Model in ONNX Format",
@@ -2466,6 +2538,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "Git Install Tutorial",
+    "url": "https://www.datacamp.com/tutorial/git-install-tutorial",
+    "category": "Programming",
+    "publication": "DataCamp"
+  },
+  {
     "title": "Git for Data Science Cheatsheet",
     "url": "https://www.kdnuggets.com/2022/11/git-data-science-cheatsheet.html",
     "category": "Cheat Sheets",
@@ -2494,6 +2572,12 @@
     "url": "https://www.kdnuggets.com/2023/03/github-cli-data-science-cheat-sheet.html",
     "category": "Cheat Sheets",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "GitHub and Git Tutorial for Beginners",
+    "url": "https://www.datacamp.com/tutorial/github-and-git-tutorial-for-beginners",
+    "category": "Programming",
+    "publication": "DataCamp"
   },
   {
     "title": "Google’s Harness² Tutorial: Build and Test Self-Improving AI Agents with OpenCode and DeepSeek",
@@ -2664,10 +2748,22 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "How to Concatenate in Tableau Tutorial",
+    "url": "https://www.datacamp.com/tutorial/how-to-concatenate-in-tableau-tutorial",
+    "category": "Data Science",
+    "publication": "DataCamp"
+  },
+  {
     "title": "How to Crawl an Entire Documentation Site with Olostep",
     "url": "https://www.kdnuggets.com/how-to-crawl-an-entire-documentation-site-with-olostep",
     "category": "Python",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "How to Create a Dashboard in Tableau",
+    "url": "https://www.datacamp.com/tutorial/tableau-dashboard-tutorial",
+    "category": "Data Science",
+    "publication": "DataCamp"
   },
   {
     "title": "How to Create a Dermatology Q&A Dataset with OpenAI Harmony & Firecrawl Search",
@@ -2698,6 +2794,12 @@
     "url": "https://www.kdnuggets.com/how-to-deploy-your-first-app-on-fastapi-cloud",
     "category": "Machine Learning Operations (MLOps)",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "How to Execute SQL Queries in Python and R Tutorial",
+    "url": "https://www.datacamp.com/tutorial/tutorial-how-to-execute-sql-queries-in-r-and-python",
+    "category": "SQL",
+    "publication": "DataCamp"
   },
   {
     "title": "How to Fine-Tune FunctionGemma: A Step-by-Step Guide",
@@ -2748,6 +2850,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "How to Import Data Into R: A Complete Guide",
+    "url": "https://www.datacamp.com/tutorial/r-data-import-tutorial",
+    "category": "Data Science",
+    "publication": "DataCamp"
+  },
+  {
     "title": "How to Learn AI the Lazy Way",
     "url": "https://www.kdnuggets.com/how-to-learn-ai-the-lazy-way",
     "category": "Career Advice",
@@ -2781,6 +2889,12 @@
     "title": "How to Reduce Token Usage in AI Coding Agents: 4 Tools That Can Help",
     "url": "https://www.datacamp.com/tutorial/how-to-reduce-token-usage-in-ai-coding-agents",
     "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "How to Resolve Merge Conflicts in Git Tutorial",
+    "url": "https://www.datacamp.com/tutorial/how-to-resolve-merge-conflicts-in-git-tutorial",
+    "category": "Programming",
     "publication": "DataCamp"
   },
   {
@@ -2958,6 +3072,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "How to Set Up Kimi K2.7 Code with Pi: The Ultimate AI Coding Environment",
+    "url": "https://www.datacamp.com/tutorial/how-to-set-up-kimi-k2-7-code-with-pi-the-ultimate-ai-coding-environment",
+    "category": "Large Language Models (LLMs)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "How to Setup Julia on Jupyter Notebook",
     "url": "https://www.kdnuggets.com/2022/11/setup-julia-jupyter-notebook.html",
     "category": "Programming",
@@ -3096,6 +3216,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "Introduction to t-SNE",
+    "url": "https://www.datacamp.com/tutorial/introduction-t-sne",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "Introductory Pandas Tutorial",
     "url": "https://www.kdnuggets.com/2022/03/introductory-pandas-tutorial.html",
     "category": "Python",
@@ -3105,6 +3231,12 @@
     "title": "Jenkins for MLOps: A Complete CI/CD Tutorial",
     "url": "https://www.datacamp.com/tutorial/jenkins-tutorial",
     "category": "Machine Learning Operations (MLOps)",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "Joining DataFrames in pandas: merge(), concat() & join()",
+    "url": "https://www.datacamp.com/tutorial/joining-dataframes-pandas",
+    "category": "Python",
     "publication": "DataCamp"
   },
   {
@@ -3118,6 +3250,12 @@
     "url": "https://www.analyticsvidhya.com/blog/2021/07/julia-a-new-age-of-data-science",
     "category": "Data Science",
     "publication": "Analytics Vidhya"
+  },
+  {
+    "title": "K Means Clusters in Tableau with TabPy Tutorial",
+    "url": "https://www.datacamp.com/tutorial/getting-started-with-tabpy",
+    "category": "Data Science",
+    "publication": "DataCamp"
   },
   {
     "title": "K-Nearest Neighbors (KNN) Classification with R Tutorial",
@@ -3224,6 +3362,18 @@
   {
     "title": "Llama 4 With RAG: A Guide With Demo Project",
     "url": "https://www.datacamp.com/tutorial/llama-4-rag",
+    "category": "Large Language Models (LLMs)",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "Llama.cpp 1.0 Tutorial: What's New and How to Get Started with Desktop App",
+    "url": "https://www.datacamp.com/tutorial/llama-cpp-tutorial",
+    "category": "Large Language Models (LLMs)",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "LlamaIndex: Adding Personal Data to LLMs",
+    "url": "https://www.datacamp.com/tutorial/llama-index-adding-personal-data-to-llms",
     "category": "Large Language Models (LLMs)",
     "publication": "DataCamp"
   },
@@ -3345,6 +3495,12 @@
     "title": "NVIDIA PersonaPlex Tutorial: Run a Natural, Real-Time Local Voice Assistant",
     "url": "https://www.datacamp.com/tutorial/nvidia-personaplex-tutorial",
     "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "Naive Bayes Classification Tutorial using Scikit-learn",
+    "url": "https://www.datacamp.com/tutorial/naive-bayes-scikit-learn",
+    "category": "Machine Learning (ML)",
     "publication": "DataCamp"
   },
   {
@@ -3540,6 +3696,18 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "Python List Functions & Methods Tutorial and Examples",
+    "url": "https://www.datacamp.com/tutorial/python-list-function",
+    "category": "Python",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "Python Sets and Set Theory Tutorial",
+    "url": "https://www.datacamp.com/tutorial/sets-in-python",
+    "category": "Python",
+    "publication": "DataCamp"
+  },
+  {
     "title": "Python String Matching Without Complex RegEx Syntax",
     "url": "https://www.kdnuggets.com/2023/02/python-string-matching-without-complex-regex-syntax.html",
     "category": "Python",
@@ -3580,6 +3748,12 @@
     "url": "https://www.kdnuggets.com/read-this-before-you-take-any-free-data-science-course",
     "category": "Career Advice",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "Recurrent Neural Network Tutorial (RNN)",
+    "url": "https://www.datacamp.com/tutorial/tutorial-for-recurrent-neural-network",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
   },
   {
     "title": "Reinforcement Learning for Newbies",
@@ -3750,6 +3924,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "SQLAlchemy Tutorial With Examples",
+    "url": "https://www.datacamp.com/tutorial/sqlalchemy-tutorial-examples",
+    "category": "SQL",
+    "publication": "DataCamp"
+  },
+  {
     "title": "Scikit-learn for Machine Learning Cheat Sheet",
     "url": "https://www.kdnuggets.com/2022/12/scikit-learn-machine-learning-cheatsheet.html",
     "category": "Cheat Sheets",
@@ -3918,6 +4098,18 @@
     "publication": "DataCamp"
   },
   {
+    "title": "The 20 Basic Excel Formulas Everyone Needs to Know",
+    "url": "https://www.datacamp.com/tutorial/basic-excel-formulas-for-everyone",
+    "category": "Data Science",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "The 41 Top Python Interview Questions & Answers For 2026",
+    "url": "https://www.datacamp.com/blog/top-python-interview-questions-and-answers",
+    "category": "Career Advice",
+    "publication": "DataCamp"
+  },
+  {
     "title": "The 5 Best Vector Databases You Must Try in 2024",
     "url": "https://www.kdnuggets.com/the-5-best-vector-databases-you-must-try-in-2024",
     "category": "Large Language Models (LLMs)",
@@ -4074,6 +4266,12 @@
     "publication": "DataCamp"
   },
   {
+    "title": "The Machine Learning Life Cycle Explained",
+    "url": "https://www.datacamp.com/blog/machine-learning-lifecycle-explained",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "The Machine Learning Lifecycle",
     "url": "https://www.kdnuggets.com/2022/06/making-sense-crispmlq-machine-learning-lifecycle-process.html",
     "category": "Machine Learning Operations (MLOps)",
@@ -4125,6 +4323,12 @@
     "title": "The Top 11 AI Coding Assistants to Use in 2024",
     "url": "https://www.datacamp.com/blog/best-ai-coding-assistants",
     "category": "Programming",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "The Top 39 Data Engineering Interview Questions and Answers in 2026",
+    "url": "https://www.datacamp.com/blog/top-21-data-engineering-interview-questions-and-answers",
+    "category": "Career Advice",
     "publication": "DataCamp"
   },
   {
@@ -4182,8 +4386,20 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "Tokenization in NLP: How It Works, Challenges, and Use Cases",
+    "url": "https://www.datacamp.com/blog/what-is-tokenization",
+    "category": "Natural Language Processing (NLP)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "Top 10 AI Agent Projects to Build in 2025 (With Guides and Demos)",
     "url": "https://www.datacamp.com/blog/top-ai-agent-projects",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "Top 10 AI Decision Models in 2026: Open-Source and Proprietary Models Compared",
+    "url": "https://www.datacamp.com/blog/top-ai-decision-models",
     "category": "Artificial Intelligence (AI)",
     "publication": "DataCamp"
   },
@@ -4318,6 +4534,12 @@
     "url": "https://www.kdnuggets.com/top-3-video-generation-models",
     "category": "Artificial Intelligence (AI)",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "Top 35 Machine Learning Interview Questions For 2026",
+    "url": "https://www.datacamp.com/blog/top-machine-learning-interview-questions",
+    "category": "Career Advice",
+    "publication": "DataCamp"
   },
   {
     "title": "Top 5 AI Coding Assistants You Must Try",
@@ -4668,6 +4890,12 @@
     "publication": "Machinelearningmastery"
   },
   {
+    "title": "Unit Testing in Python Tutorial",
+    "url": "https://www.datacamp.com/tutorial/unit-testing-python",
+    "category": "Python",
+    "publication": "DataCamp"
+  },
+  {
     "title": "Universal Commerce Protocol Tutorial: Build Your First UCP Server",
     "url": "https://www.datacamp.com/tutorial/universal-commerce-protocol-ucp-tutorial",
     "category": "Artificial Intelligence (AI)",
@@ -4683,6 +4911,12 @@
     "title": "Unlocking the Potential of Google Bard for Data Science Projects",
     "url": "https://www.datacamp.com/blog/google-bard-for-data-science-projects",
     "category": "Data Science",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "Unsloth Guide: Optimize and Speed Up LLM Fine-Tuning",
+    "url": "https://www.datacamp.com/tutorial/unsloth-guide-optimize-and-speed-up-llm-fine-tuning",
+    "category": "Large Language Models (LLMs)",
     "publication": "DataCamp"
   },
   {
@@ -4818,6 +5052,12 @@
     "publication": "DataCamp"
   },
   {
+    "title": "Visualizing Data with Python and Tableau Tutorial",
+    "url": "https://www.datacamp.com/tutorial/visualizing-data-with-python-and-tableau-tutorial",
+    "category": "Data Science",
+    "publication": "DataCamp"
+  },
+  {
     "title": "Warp Terminal Tutorial: AI-Powered Features for Developers and Data Pros",
     "url": "https://www.datacamp.com/tutorial/warp-terminal-tutorial",
     "category": "Artificial Intelligence (AI)",
@@ -4840,6 +5080,12 @@
     "url": "https://www.kdnuggets.com/what-everyone-is-getting-wrong-about-typesafe-ais-jev",
     "category": "Artificial Intelligence (AI)",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "What Is Deep Learning? A Tutorial for Beginners",
+    "url": "https://www.datacamp.com/tutorial/tutorial-deep-learning-tutorial",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
   },
   {
     "title": "What Professionals Should Know About Data Science and AI, According to Harvard Business School Online",
@@ -4866,15 +5112,51 @@
     "publication": "DataCamp"
   },
   {
+    "title": "What is Algorithmic Bias?",
+    "url": "https://www.datacamp.com/blog/what-is-algorithmic-bias",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "What is Bagging in Machine Learning? A Guide With Examples",
+    "url": "https://www.datacamp.com/tutorial/what-bagging-in-machine-learning-a-guide-with-examples",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "What is Cognitive Computing?",
+    "url": "https://www.datacamp.com/blog/what-is-cognitive-computing",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "What is Competitive Learning?",
+    "url": "https://www.datacamp.com/blog/what-is-competitive-learning",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "What is DALL-E?",
     "url": "https://www.datacamp.com/blog/what-is-dall-e",
     "category": "Computer Vision",
     "publication": "DataCamp"
   },
   {
+    "title": "What is Eager Learning?",
+    "url": "https://www.datacamp.com/blog/what-is-eager-learning",
+    "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "What is Feature Learning?",
     "url": "https://www.datacamp.com/blog/what-is-feature-learning",
     "category": "Machine Learning (ML)",
+    "publication": "DataCamp"
+  },
+  {
+    "title": "What is GPT-4 and Why Does it Matter?",
+    "url": "https://www.datacamp.com/blog/what-we-know-gpt4",
+    "category": "Large Language Models (LLMs)",
     "publication": "DataCamp"
   },
   {

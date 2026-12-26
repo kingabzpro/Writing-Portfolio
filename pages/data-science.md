@@ -70,6 +70,13 @@ A collection of resources, tutorials, and articles about Data Science.
 - [Julia: A New Age of Data Science](https://www.analyticsvidhya.com/blog/2021/07/julia-a-new-age-of-data-science)
 - [Julia: A New Age Data Science](https://towardsdatascience.com/julia-for-data-science-a-new-age-data-science-bf0747a94851/)
 - [Analyzing and Predicting Consumer Engagement](https://towardsdatascience.com/analyzing-and-predicting-consumer-engagement-8b3229f0cbad/)
+- [The 20 Basic Excel Formulas Everyone Needs to Know](https://www.datacamp.com/tutorial/basic-excel-formulas-for-everyone)
+- [Deploying Python Functions and Prophet Forecasting Model in Tableau with TabPy](https://www.datacamp.com/tutorial/tabpy-tutorial-deploying-python-functions-and-prophet-forecasting-model)
+- [K Means Clusters in Tableau with TabPy Tutorial](https://www.datacamp.com/tutorial/getting-started-with-tabpy)
+- [Visualizing Data with Python and Tableau Tutorial](https://www.datacamp.com/tutorial/visualizing-data-with-python-and-tableau-tutorial)
+- [How to Concatenate in Tableau Tutorial](https://www.datacamp.com/tutorial/how-to-concatenate-in-tableau-tutorial)
+- [How to Create a Dashboard in Tableau](https://www.datacamp.com/tutorial/tableau-dashboard-tutorial)
+- [How to Import Data Into R: A Complete Guide](https://www.datacamp.com/tutorial/r-data-import-tutorial)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

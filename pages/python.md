@@ -60,6 +60,13 @@ A collection of resources, tutorials, and articles about Python.
 - [Training BERT Text Classifier on Tensor Processing Unit (TPU)](https://www.analyticsvidhya.com/blog/2021/08/training-bert-text-classifier-on-tensor-processing-unit-tpu)
 - [Creating Data Science Python Package using Jupyter Notebook](https://www.analyticsvidhya.com/blog/2021/07/creating-data-science-python-package-using-jupyter-notebook)
 - [Creating a Data Science Python Package Using Jupyter Notebook](https://towardsdatascience.com/creating-data-science-python-package-using-jupyter-notebook-6fa6e6b74a87/)
+- [Unit Testing in Python Tutorial](https://www.datacamp.com/tutorial/unit-testing-python)
+- [21 Essential Python Tools](https://www.datacamp.com/tutorial/21-essential-python-tools)
+- [Creating Synthetic Data with Python Faker Tutorial](https://www.datacamp.com/tutorial/creating-synthetic-data-with-python-faker-tutorial)
+- [Python List Functions & Methods Tutorial and Examples](https://www.datacamp.com/tutorial/python-list-function)
+- [Exception & Error Handling in Python](https://www.datacamp.com/tutorial/exception-handling-python)
+- [Python Sets and Set Theory Tutorial](https://www.datacamp.com/tutorial/sets-in-python)
+- [Joining DataFrames in pandas: merge(), concat() & join()](https://www.datacamp.com/tutorial/joining-dataframes-pandas)
 
 <a href="/" class="button back-home-btn"><i class="fas fa-home"></i><span>Back to Home</span></a>
 

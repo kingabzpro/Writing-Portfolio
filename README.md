@@ -31,12 +31,18 @@ Build output goes to `dist/`.
 
 - Source content remains in `pages/*.md`
 - Search index is generated to `public/search.json`
-- Latest posts are generated to `public/assets/data/latest.json`
+- Latest Posts uses the publisher dates and featured images recorded in `public/assets/data/latest.json`
 
-To regenerate data directly:
+To regenerate the search index:
 
 ```bash
 python update_search.py
+```
+
+To refresh Latest Posts, save the featured images under `public/assets/images/latest/` and pass a JSON list with `title`, `url`, `date`, `publication`, and `imageUrl` for each post. Use the original publication date.
+
+```bash
+python update_search.py --latest-input path/to/latest-posts.json
 ```
 
 ## Docker
