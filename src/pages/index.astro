@@ -6,6 +6,7 @@ import LatestPosts from "../components/LatestPosts.astro";
 import SearchPanel from "../components/SearchPanel.astro";
 import SocialLinks from "../components/SocialLinks.astro";
 import CategoryIcon from "../components/CategoryIcon.astro";
+import { Icon } from "astro-icon/components";
 import { Image } from "astro:assets";
 import { topicCovers } from "../lib/portfolio-covers";
 import { SITE } from "../lib/seo";
@@ -171,6 +172,19 @@ const homeStructuredData = {
     </p>
     <SocialLinks items={contentData.social} />
   </section>
+
+  <footer slot="footer" class="site-footer">
+    <div class="inner">
+      <p class="audit-badge">
+        <span class="audit-icon" aria-hidden="true"><Icon name="fa6-solid:circle-check" size={16} /></span>
+        <span>Audited on <time datetime="2026-12-26">December 26, 2026</time></span>
+      </p>
+      <p>
+        © 2027 Abid Ali Awan · Licensed under{" "}
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a>
+      </p>
+    </div>
+  </footer>
 </BaseLayout>
 
 <style>
@@ -230,6 +244,42 @@ const homeStructuredData = {
   .illustrated-topic a:focus-visible h3 {
     text-decoration: underline;
     text-underline-offset: 0.17em;
+  }
+
+  .site-footer {
+    border-top: 1px solid var(--border);
+    padding: 1rem 0 1.4rem;
+    color: var(--ink-500);
+    font-size: 0.88rem;
+  }
+
+  .site-footer .inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem 1rem;
+  }
+
+  .site-footer p {
+    margin: 0;
+  }
+
+  .audit-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.22rem 0.75rem;
+    border: 1px solid var(--hero-border);
+    border-radius: 999px;
+    background: var(--hero-gradient);
+    color: var(--ink-800);
+    font-weight: 600;
+  }
+
+  .audit-icon {
+    display: inline-flex;
+    color: color-mix(in srgb, var(--mint-400) 70%, var(--ink-950));
   }
 
   @media (max-width: 560px) {
