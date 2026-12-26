@@ -8,7 +8,8 @@
     "dev": "bunx astro dev --host 0.0.0.0 --port 4321",
     "build": "bunx astro build",
     "preview": "bunx astro preview --host 0.0.0.0 --port 4321",
-    "check": "bunx astro check"
+    "check": "bunx astro check",
+    "test": "node --test"
   },
   "dependencies": {
     "@iconify-json/fa6-brands": "^1.2.6",

@@ -66,12 +66,6 @@
     "publication": "KDnuggets"
   },
   {
-    "title": "10 Essential Python Libraries Every Data Analyst Should Know",
-    "url": "https://www.firecrawl.dev/blog/python-libraries-for-data-analysts",
-    "category": "Python",
-    "publication": "Firecrawl"
-  },
-  {
     "title": "10 Essential SQL Commands for Data Science",
     "url": "https://www.kdnuggets.com/2022/10/10-essential-sql-commands-data-science.html",
     "category": "SQL",
@@ -342,6 +336,12 @@
     "publication": "Firecrawl"
   },
   {
+    "title": "11 Essential Python Libraries Every Data Analyst Should Know",
+    "url": "https://www.firecrawl.dev/blog/python-libraries-for-data-analysts",
+    "category": "Python",
+    "publication": "Firecrawl"
+  },
+  {
     "title": "11 Top Open-Source LLMs for 2026 and Their Uses",
     "url": "https://www.datacamp.com/blog/top-open-source-llms",
     "category": "Large Language Models (LLMs)",
@@ -364,6 +364,12 @@
     "url": "https://www.kdnuggets.com/2022/07/12-essential-vscode-extensions-data-science.html",
     "category": "Programming",
     "publication": "KDnuggets"
+  },
+  {
+    "title": "12 Exciting AI Projects for All Levels in 2026",
+    "url": "https://www.datacamp.com/blog/7-ai-projects-for-all-levels",
+    "category": "Artificial Intelligence (AI)",
+    "publication": "DataCamp"
   },
   {
     "title": "12 LLM Projects For All Levels",
@@ -489,7 +495,7 @@
     "title": "3 Ways of Using Gemma 2 Locally",
     "url": "https://machinelearningmastery.com/3-ways-of-using-gemma-2-locally/",
     "category": "Large Language Models (LLMs)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "3 Ways to Access Claude AI for Free",
@@ -555,7 +561,7 @@
     "title": "5 AI Agent Projects for Beginners",
     "url": "https://machinelearningmastery.com/5-ai-agent-projects-for-beginners/",
     "category": "Artificial Intelligence (AI)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "5 AI Code Editors to Use in 2025",
@@ -675,7 +681,7 @@
     "title": "5 Free Books on Machine Learning Algorithms You Must Read",
     "url": "https://machinelearningmastery.com/5-free-books-on-machine-learning-algorithms-you-must-read/",
     "category": "Career Advice",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "5 Free Books to Learn Statistics",
@@ -687,7 +693,7 @@
     "title": "5 Free Courses on Reinforcement Learning",
     "url": "https://machinelearningmastery.com/5-free-courses-on-reinforcement-learning/",
     "category": "Career Advice",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "5 Free Courses to Learn AI Engineering",
@@ -711,7 +717,7 @@
     "title": "5 Free Datasets to Start Your Machine Learning Projects",
     "url": "https://machinelearningmastery.com/5-free-datasets-start-your-machine-learning-projects/",
     "category": "Machine Learning (ML)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "5 Free Hosting Platform For Machine Learning Applications",
@@ -753,7 +759,7 @@
     "title": "5 Free Platforms to Collaborate on Machine Learning Projects",
     "url": "https://machinelearningmastery.com/5-free-platforms-to-collaborate-on-machine-learning-projects/",
     "category": "Machine Learning (ML)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "5 Free Tools For Detecting ChatGPT, GPT3, and GPT2",
@@ -897,7 +903,7 @@
     "title": "5 Useful Loss Functions",
     "url": "https://machinelearningmastery.com/5-useful-loss-functions/",
     "category": "Machine Learning (ML)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "5 Vector Similarity Search Algorithms for LLMs",
@@ -1062,12 +1068,6 @@
     "publication": "KDnuggets"
   },
   {
-    "title": "7 Exciting AI Projects for Beginner, Intermediate, and Advanced Learners",
-    "url": "https://www.datacamp.com/blog/7-ai-projects-for-all-levels",
-    "category": "Artificial Intelligence (AI)",
-    "publication": "DataCamp"
-  },
-  {
     "title": "7 Free Cloud IDE for Data Science That You Are Missing Out",
     "url": "https://www.kdnuggets.com/7-free-cloud-ide-for-data-science-that-you-are-missing-out",
     "category": "Data Science",
@@ -1107,7 +1107,7 @@
     "title": "7 Free Resource to Master LLMs",
     "url": "https://machinelearningmastery.com/7-free-resource-to-master-llms/",
     "category": "Career Advice",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "7 Free Web APIs Every Developer and Vibe Coder Should Know",
@@ -1122,7 +1122,7 @@
     "publication": "KDnuggets"
   },
   {
-    "title": "7 GitHub Projects to Master Machine Learning",
+    "title": "7 GitHub Projects to Master Machine Learning Operations",
     "url": "https://www.kdnuggets.com/7-github-projects-to-master-machine-learning",
     "category": "Machine Learning (ML)",
     "publication": "KDnuggets"
@@ -1173,7 +1173,7 @@
     "title": "7 Machine Learning Projects That Can Add Value to Any Resume",
     "url": "https://machinelearningmastery.com/7-machine-learning-projects-that-can-add-value-to-any-resume/",
     "category": "Career Advice",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "7 Modern SQL Databases You Must Know in 2024",
@@ -1440,6 +1440,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "A New Way of Building Machine Learning Pipelines",
+    "url": "https://pub.towardsai.net/a-new-way-of-building-machine-learning-pipelines-54700ed1aded",
+    "category": "Machine Learning Operations (MLOps)",
+    "publication": "Towards AI"
+  },
+  {
     "title": "A New Way of Managing Deep Learning Datasets",
     "url": "https://www.kdnuggets.com/2022/03/new-way-managing-deep-learning-datasets.html",
     "category": "Machine Learning (ML)",
@@ -1449,12 +1455,6 @@
     "title": "A Practical Vibe Coding Tech Stack For Fast Shipping",
     "url": "https://www.datacamp.com/blog/vibe-coding-tech-stack",
     "category": "Artificial Intelligence (AI)",
-    "publication": "DataCamp"
-  },
-  {
-    "title": "A Simple Guide to GitOps",
-    "url": "https://www.datacamp.com/tutorial/guide-to-gitops",
-    "category": "Machine Learning Operations (MLOps)",
     "publication": "DataCamp"
   },
   {
@@ -1509,7 +1509,7 @@
     "title": "Always Create Three Resumes for Data Science Jobs",
     "url": "https://pub.towardsai.net/always-create-three-r%C3%A9sum%C3%A9-for-data-science-jobs-177601b4abb7",
     "category": "Career Advice",
-    "publication": "Towardsai"
+    "publication": "Towards AI"
   },
   {
     "title": "An Introduction to Papers With Code",
@@ -1665,7 +1665,7 @@
     "title": "Building 3 Fun AI Applications with ControlFlow",
     "url": "https://machinelearningmastery.com/building-3-fun-ai-applications-with-controlflow/",
     "category": "Large Language Models (LLMs)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Building A Simple MCP Server",
@@ -1749,7 +1749,7 @@
     "title": "Building Pakistan Notice Helper: A Small AI Tool for a Very Local Safety Problem",
     "url": "https://huggingface.co/blog/build-small-hackathon/building-pakistan-notice-helper",
     "category": "Artificial Intelligence (AI)",
-    "publication": "Huggingface"
+    "publication": "Hugging Face"
   },
   {
     "title": "Building Your First AI Agent in Python with the OpenAI Agents SDK",
@@ -1773,7 +1773,7 @@
     "title": "Building a Simple RAG Application Using LlamaIndex",
     "url": "https://machinelearningmastery.com/building-a-simple-rag-application-using-llamaindex/",
     "category": "Large Language Models (LLMs)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Building an MCP Server and Client with FastMCP 2.0",
@@ -1785,7 +1785,7 @@
     "title": "Building vs Contracting MLOps Teams: Which Path is Right for Your Business?",
     "url": "https://nexusml.co/blog/hiring-vs-contracting-mlops-teams/",
     "category": "Machine Learning Operations (MLOps)",
-    "publication": "Nexusml"
+    "publication": "NexusML"
   },
   {
     "title": "Building with Gemini 3.1 Pro: The Ultimate Coding Agent Tutorial",
@@ -1821,7 +1821,7 @@
     "title": "ChatGPT as Your Expert Helper",
     "url": "https://machinelearningmastery.com/chatgpt-as-your-expert-helper/",
     "category": "Artificial Intelligence (AI)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "ChatGPT for Data Science Cheat Sheet",
@@ -1860,7 +1860,7 @@
     "publication": "DataCamp"
   },
   {
-    "title": "Claude vs. ChatGPT: Which AI Assistant Should Data Scientists Choose in 2023?",
+    "title": "Claude vs. ChatGPT for Data Science: A Comparative Analysis",
     "url": "https://www.datacamp.com/blog/claude-vs-chatgpt-data-science-comparison",
     "category": "Data Science",
     "publication": "DataCamp"
@@ -1965,7 +1965,7 @@
     "title": "Demand for MLOps Solutions in the World of Large Language Models",
     "url": "https://nexusml.co/blog/demand-for-mlops-solutions/",
     "category": "Machine Learning Operations (MLOps)",
-    "publication": "Nexusml"
+    "publication": "NexusML"
   },
   {
     "title": "Deploying DeepSeek R1 on Databricks: A Step-by-Step Guide",
@@ -2022,6 +2022,12 @@
     "publication": "KDnuggets"
   },
   {
+    "title": "Designing a Promotional Strategy for Alcoholic Drinks in Russia",
+    "url": "https://pub.towardsai.net/designing-a-promotional-strategy-for-alcoholic-drinks-in-russia-ec542c153004",
+    "category": "Data Science",
+    "publication": "Towards AI"
+  },
+  {
     "title": "Devstral Quickstart Guide: Run Mistral AI's LLM Locally",
     "url": "https://www.datacamp.com/tutorial/devstral-quickstart-guide",
     "category": "Artificial Intelligence (AI)",
@@ -2037,7 +2043,7 @@
     "title": "Digital Learning During Covid19: A Complete Analysis",
     "url": "https://pub.towardsai.net/digital-learning-during-covid19-a-complete-analysis-45c525b1904",
     "category": "Data Science",
-    "publication": "Towardsai"
+    "publication": "Towards AI"
   },
   {
     "title": "Discord bot using DailoGPT and HuggingFace API.",
@@ -2061,7 +2067,7 @@
     "title": "Driving Efficiency in Business with Proactive MLOps & AI Solutions",
     "url": "https://nexusml.co/blog/proactive-mlops-ai-solutions/",
     "category": "Machine Learning Operations (MLOps)",
-    "publication": "Nexusml"
+    "publication": "NexusML"
   },
   {
     "title": "DuckDB Tutorial: Building AI Projects",
@@ -2127,13 +2133,13 @@
     "title": "Export Your ML Model in ONNX Format",
     "url": "https://machinelearningmastery.com/export-your-ml-model-in-onnx-format/",
     "category": "Machine Learning (ML)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Extract Structured Web Data with Python and Olostep",
     "url": "https://huggingface.co/blog/kingabzpro/olostep-llm-extract",
     "category": "Python",
-    "publication": "Huggingface"
+    "publication": "Hugging Face"
   },
   {
     "title": "Fine Tuning Google Gemma: Enhancing LLMs with Customized Instructions",
@@ -2190,7 +2196,7 @@
     "publication": "DataCamp"
   },
   {
-    "title": "Fine-Tuning LLaMA 2: A Step-by-Step Guide to Customizing the Large Language Model",
+    "title": "Fine-Tuning Llama 2 on Consumer Hardware: A Complete QLoRA Tutorial",
     "url": "https://www.datacamp.com/tutorial/fine-tuning-llama-2",
     "category": "Large Language Models (LLMs)",
     "publication": "DataCamp"
@@ -2349,7 +2355,7 @@
     "title": "Further Stable Diffusion Pipeline with Diffusers",
     "url": "https://machinelearningmastery.com/further-stable-diffusion-pipeline-with-diffusers/",
     "category": "Computer Vision",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "GLM-5.3-Flash Tutorial: Build a Multi-Agent Stock Analyst",
@@ -2421,7 +2427,7 @@
     "title": "Generate Realistic Faces in Stable Diffusion",
     "url": "https://machinelearningmastery.com/generate-realistic-faces/",
     "category": "Computer Vision",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Generative AI with Large Language Models: Hands-On Training",
@@ -2529,7 +2535,7 @@
     "title": "Getting Started with Zero-Shot Text Classification",
     "url": "https://machinelearningmastery.com/getting-started-with-zero-shot-text-classification/",
     "category": "Natural Language Processing (NLP)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Getting Started with the Claude 2 and Anthropic API",
@@ -2661,7 +2667,7 @@
     "title": "How I Built an AI Scholarship Finder with Olostep",
     "url": "https://huggingface.co/blog/kingabzpro/ai-scholarship-finder-with-olostep",
     "category": "Artificial Intelligence (AI)",
-    "publication": "Huggingface"
+    "publication": "Hugging Face"
   },
   {
     "title": "How LLM Inference Works: A Practical Guide to Serving and Optimizing Large Language Models",
@@ -2745,7 +2751,7 @@
     "title": "How to Build a Multi-Agent Research Assistant in Python",
     "url": "https://machinelearningmastery.com/how-to-build-a-multi-agent-research-assistant-in-python/",
     "category": "Python",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "How to Build a Simple AI Web Scraper with Python",
@@ -3195,7 +3201,7 @@
     "title": "Image Classification Inference with FastAPI",
     "url": "https://nexusml.co/blog/image-classification-inference-fastapi/",
     "category": "Machine Learning Operations (MLOps)",
-    "publication": "Nexusml"
+    "publication": "NexusML"
   },
   {
     "title": "Implementing DBSCAN in Python",
@@ -3213,7 +3219,7 @@
     "title": "Introduction to AutoML: Automating Machine Learning Workflows",
     "url": "https://machinelearningmastery.com/introduction-to-automl-automating-machine-learning-workflows/",
     "category": "Machine Learning (ML)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Introduction to ChatGPT Next Web (NextChat)",
@@ -3453,7 +3459,7 @@
     "title": "Mastering Digital Art with Stable Diffusion",
     "url": "https://machinelearningmastery.com/mastering-digital-art-with-stable-diffusion/",
     "category": "Books by Abid",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Mastering SQL NOT EQUAL Operator: A Beginner's Guide",
@@ -3471,7 +3477,7 @@
     "title": "Maximizing Productivity with ChatGPT",
     "url": "https://machinelearningmastery.com/productivity-with-chatgpt/",
     "category": "Books by Abid",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
@@ -3882,7 +3888,7 @@
     "publication": "KDnuggets"
   },
   {
-    "title": "Run a Mythos Enhanced Qwen Model Locally with Hermes Agen",
+    "title": "Run a Mythos Enhanced Qwen Model Locally with Hermes Agent",
     "url": "https://www.datacamp.com/tutorial/run-a-mythos-enhanced-qwen-model-locally-with-hermes-agent",
     "category": "Artificial Intelligence (AI)",
     "publication": "DataCamp"
@@ -3987,7 +3993,7 @@
     "title": "Securing FastAPI Endpoints for MLOps: An Authentication Guide",
     "url": "https://machinelearningmastery.com/securing-fastapi-endpoints-for-mlops-an-authentication-guide/",
     "category": "Python",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Securing Machine Learning Applications with Authentication and User Management",
@@ -3999,7 +4005,7 @@
     "title": "Securing Your FastAPI ML Application",
     "url": "https://nexusml.co/blog/securing-fastapi-ml-application/",
     "category": "Machine Learning Operations (MLOps)",
-    "publication": "Nexusml"
+    "publication": "NexusML"
   },
   {
     "title": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
@@ -4095,7 +4101,7 @@
     "title": "Strategies for Effective Brainstorming with ChatGPT",
     "url": "https://machinelearningmastery.com/strategies-for-effective-brainstorming-with-chatgpt/",
     "category": "Artificial Intelligence (AI)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Streamline Your Machine Learning Workflow with Scikit-learn Pipelines",
@@ -4146,6 +4152,12 @@
     "publication": "DataCamp"
   },
   {
+    "title": "The 13 Best AI Coding Assistants in 2026",
+    "url": "https://www.datacamp.com/blog/best-ai-coding-assistants",
+    "category": "Programming",
+    "publication": "DataCamp"
+  },
+  {
     "title": "The 20 Basic Excel Formulas Everyone Needs to Know",
     "url": "https://www.datacamp.com/tutorial/basic-excel-formulas-for-everyone",
     "category": "Data Science",
@@ -4179,7 +4191,7 @@
     "title": "The Beginner’s Guide to Data Science",
     "url": "https://pub.towardsai.net/the-beginners-guide-to-data-science-70a02f5a0ea3",
     "category": "Data Science",
-    "publication": "Towardsai"
+    "publication": "Towards AI"
   },
   {
     "title": "The Best Agentic AI Browsers to Look For in 2026",
@@ -4287,7 +4299,7 @@
     "title": "The Evolution of Tabular Data: From Analysis to AI",
     "url": "https://pub.towardsai.net/the-evolution-of-tabular-data-from-analysis-to-ai-8f016f448acc",
     "category": "Data Science",
-    "publication": "Towardsai"
+    "publication": "Towards AI"
   },
   {
     "title": "The Generative AI Bubble Will Burst Soon",
@@ -4299,7 +4311,7 @@
     "title": "The Guide To Data Analysis With Duck DB",
     "url": "https://pub.towardsai.net/the-guide-to-data-analysis-with-duck-db-93a79950a08f",
     "category": "Data Science",
-    "publication": "Towardsai"
+    "publication": "Towards AI"
   },
   {
     "title": "The Guide to Data Analysis with DuckDB",
@@ -4377,12 +4389,6 @@
     "title": "The Top 100+ Agent Skills For OpenClaw, Codex and Claude",
     "url": "https://www.datacamp.com/blog/top-agent-skills",
     "category": "Artificial Intelligence (AI)",
-    "publication": "DataCamp"
-  },
-  {
-    "title": "The Top 11 AI Coding Assistants to Use in 2024",
-    "url": "https://www.datacamp.com/blog/best-ai-coding-assistants",
-    "category": "Programming",
     "publication": "DataCamp"
   },
   {
@@ -4617,7 +4623,7 @@
     "title": "Top 5 Agentic AI Website Builders (That Actually Ship)",
     "url": "https://machinelearningmastery.com/top-5-agentic-ai-website-builders-that-actually-ship/",
     "category": "Artificial Intelligence (AI)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Top 5 Agentic Coding CLI Tools",
@@ -4683,7 +4689,7 @@
     "title": "Top 5 MLOps Tools",
     "url": "https://nexusml.co/blog/top-5-mlops-tools/",
     "category": "Machine Learning Operations (MLOps)",
-    "publication": "Nexusml"
+    "publication": "NexusML"
   },
   {
     "title": "Top 5 Machine Learning APIs Practitioners Should Know",
@@ -4695,7 +4701,7 @@
     "title": "Top 5 Machine Learning Competitive Platforms in 2021",
     "url": "https://pub.towardsai.net/top-5-machine-learning-competitive-platforms-in-2021-feffe4c3773",
     "category": "Career Advice",
-    "publication": "Towardsai"
+    "publication": "Towards AI"
   },
   {
     "title": "Top 5 NLP Cheat Sheets for Beginners to Professional",
@@ -4905,7 +4911,7 @@
     "title": "Top Free Data Science Learning Platforms",
     "url": "https://pub.towardsai.net/top-free-data-science-learning-platforms-42eef434fd",
     "category": "Career Advice",
-    "publication": "Towardsai"
+    "publication": "Towards AI"
   },
   {
     "title": "Top Free Git GUI Clients for Beginners",
@@ -4929,7 +4935,7 @@
     "title": "Train, Serve, and Deploy a Scikit-learn Model with FastAPI",
     "url": "https://machinelearningmastery.com/train-serve-and-deploy-a-scikit-learn-model-with-fastapi/",
     "category": "Machine Learning Operations (MLOps)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Training BERT Text Classifier on Tensor Processing Unit",
@@ -4959,7 +4965,7 @@
     "title": "Understanding OpenAI Codex CLI Commands",
     "url": "https://machinelearningmastery.com/understanding-openai-codex-cli-commands/",
     "category": "Programming",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Unit Testing in Python Tutorial",
@@ -5001,7 +5007,7 @@
     "title": "Using ChatGPT for Translation Effectively",
     "url": "https://machinelearningmastery.com/using-chatgpt-for-translation-effectively/",
     "category": "Artificial Intelligence (AI)",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Using Claude 3.7 Locally",
@@ -5019,7 +5025,7 @@
     "title": "Using ControlNet with Stable Diffusion",
     "url": "https://machinelearningmastery.com/control-net-with-stable-diffusion/",
     "category": "Computer Vision",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Using DeepSeek-R1 Locally",
@@ -5085,7 +5091,7 @@
     "title": "Using OpenPose with Stable Diffusion",
     "url": "https://machinelearningmastery.com/openpose-with-stable-diffusion/",
     "category": "Computer Vision",
-    "publication": "Machinelearningmastery"
+    "publication": "Machine Learning Mastery"
   },
   {
     "title": "Using Prefect for Machine Learning Workflows",
@@ -5232,6 +5238,12 @@
     "publication": "DataCamp"
   },
   {
+    "title": "What is GitOps? A Simple Guide to Automating Infrastructure Management",
+    "url": "https://www.datacamp.com/tutorial/guide-to-gitops",
+    "category": "Machine Learning Operations (MLOps)",
+    "publication": "DataCamp"
+  },
+  {
     "title": "What is Image Recognition?",
     "url": "https://www.datacamp.com/blog/what-is-image-recognition",
     "category": "Computer Vision",
@@ -5355,7 +5367,7 @@
     "title": "When Management Asks You To Produce an AI Magic",
     "url": "https://pub.towardsai.net/data-visualization-71a54e8bd038",
     "category": "Artificial Intelligence (AI)",
-    "publication": "Towardsai"
+    "publication": "Towards AI"
   },
   {
     "title": "Why DeepSeek-V4.1-Flash Is Such an Exciting Open Model Release",

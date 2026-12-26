@@ -15,15 +15,19 @@ const PUBLICATION_NAMES: Record<string, string> = {
   freecodecamp: "freeCodeCamp",
   github: "GitHub",
   google: "Google",
+  huggingface: "Hugging Face",
   ibm: "IBM",
   kdnuggets: "KDnuggets",
   linkedin: "LinkedIn",
+  machinelearningmastery: "Machine Learning Mastery",
   medium: "Medium",
   microsoft: "Microsoft",
+  nexusml: "NexusML",
   nvidia: "NVIDIA",
   olostep: "Olostep",
   openai: "OpenAI",
   statology: "Statology",
+  towardsai: "Towards AI",
   towardsdatascience: "Towards Data Science"
 };
 

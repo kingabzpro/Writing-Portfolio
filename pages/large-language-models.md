@@ -149,7 +149,7 @@ A collection of resources, tutorials, and articles about Large Language Models (
 - [The 5 Best Vector Databases You Must Try in 2024](https://www.kdnuggets.com/the-5-best-vector-databases-you-must-try-in-2024) 
 - [Mistral 7B Tutorial: A Step-by-Step Guide to Using and Fine-Tuning Mistral 7B](https://www.datacamp.com/tutorial/mistral-7b-tutorial)
 - [Introduction to Falcon 40B: Architecture, Training Data, and Features](https://www.datacamp.com/tutorial/introduction-to-falcon-40b) 
-- [Fine-Tuning LLaMA 2: A Step-by-Step Guide to Customizing the Large Language Model](https://www.datacamp.com/tutorial/fine-tuning-llama-2)
+- [Fine-Tuning Llama 2 on Consumer Hardware: A Complete QLoRA Tutorial](https://www.datacamp.com/tutorial/fine-tuning-llama-2)
 - [What is LaMDA?](https://www.datacamp.com/blog/what-is-lamda) 
 - [The Pros and Cons of Using Large Language Models (LLMs) in the Cloud vs. Running LLMs Locally: Which Is Right for You?](https://www.datacamp.com/blog/the-pros-and-cons-of-using-llm-in-the-cloud-versus-running-llm-locally)
 - [StarCoder: The Coding Assistant That You Always Wanted](https://www.kdnuggets.com/2023/05/starcoder-coding-assistant-always-wanted.html) 
